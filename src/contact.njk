@@ -1,0 +1,34 @@
+---
+layout: basis.njk
+title: "Contact | WK Grondstoffen & Transport"
+description: "App, bel of mail WK Grondstoffen & Transport: 06 8191 5363 of info@wklok.nl. Voor zand, afvoer en containers in Noord-Limburg."
+---
+{% import "uitleg.njk" as u %}
+<div class="wrap paginakop">
+  <h1>Even overleggen?</h1>
+  <p class="intro">Appen gaat het snelst. Bellen of mailen kan ook.</p>
+</div>
+<section class="wrap">
+  <ul class="kaarten drie contactkaarten">
+    <li><h2 class="als-h3">WhatsApp</h2><p>{{ site.phone }}</p><a href="{{ site.whatsapp }}" target="_blank" rel="noopener" class="knop groen">{{ u.whatsapp() }} Stuur een appje</a></li>
+    <li><h2 class="als-h3">Bellen</h2><p>{{ site.phone }}</p><a href="tel:{{ site.tel }}" class="knop rand">Bel Wyatt</a></li>
+    <li><h2 class="als-h3">Mailen</h2><p>{{ site.email }}</p><a href="mailto:{{ site.email }}" class="knop rand">Stuur een mail</a></li>
+  </ul>
+</section>
+<section class="wrap vak">
+  <div class="paneel naast">
+    <div><h2>Weet je al wat je nodig hebt?</h2><p>Stel je aanvraag samen en zie direct een prijsindicatie, inclusief transport binnen Noord-Limburg.</p></div>
+    <a href="/aanvragen/" class="knop">Prijs aanvragen</a>
+  </div>
+</section>
+<section class="wrap vak-onder">
+  <h2>Bedrijfsgegevens</h2>
+  <dl class="gegevens">
+    <div><dt>Bedrijfsnaam</dt><dd>{{ site.eigenaar }}</dd></div>
+    <div><dt>Postadres</dt><dd>{{ site.straat }}, {{ site.postcode }} {{ site.plaats }}</dd></div>
+    <div><dt>Werkgebied</dt><dd>Noord-Limburg en omgeving</dd></div>
+    <div><dt>KvK-nummer</dt><dd>{{ site.kvk }}</dd></div>
+    <div><dt>Btw-nummer</dt><dd>{{ site.btw }}</dd></div>
+    <div><dt>IBAN</dt><dd>{{ site.iban }}</dd></div>
+  </dl>
+</section>

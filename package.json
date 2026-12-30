@@ -1,0 +1,15 @@
+{
+  "name": "wkgrondstoffen",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Website van WK Grondstoffen & Transport (Eleventy, statisch).",
+  "scripts": {
+    "build": "rm -rf _site && eleventy --quiet && node scripts/cachebust.js",
+    "dev": "eleventy --serve --port 8097",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.6"
+  }
+}

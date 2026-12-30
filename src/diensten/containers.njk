@@ -1,0 +1,47 @@
+---
+layout: dienst.njk
+title: "Afvalcontainer of opslagcontainer huren | WK Grondstoffen & Transport"
+description: "Afvalcontainer van 12, 26 of 40 m³ huren inclusief transport, of een 20ft opslagcontainer per week, maand of kwartaal. Voor klussen in Noord-Limburg."
+kruimel: Containerverhuur
+kop: Container nodig? Regelen we.
+intro: Voor het afval van je klus en voor tijdelijke opslag.
+---
+<section class="wrap">
+  <div class="paneel donker twee" id="afvalcontainer">
+    <div>
+      <h2>Afvalcontainer</h2>
+      <p class="sterk">Jij vult ’m. Wij regelen het vervoer.</p>
+      <p>Een tuin aanpakken, bestrating vervangen of verbouwen? Vraag een container aan voor bouwafval (BSA), grond, groenafval, puin of dakafval.</p>
+      <ul class="maten">
+        <li><strong>12 m³</strong>Puin en grond</li>
+        <li><strong>26 m³</strong>BSA, groen en volume</li>
+        <li><strong>40 m³</strong>BSA, groen en volume</li>
+      </ul>
+    </div>
+    <div>
+      <p class="groot-prijs">{{ prijzen.afvalcontainer | euroKort }}<span>excl. btw, inclusief transport</span><small>{{ prijzen.afvalcontainer | inclBtw | euro }} incl. btw</small></p>
+      <a href="/aanvragen/?artikel=Afvalcontainer%20huren" class="knop">Afvalcontainer aanvragen</a>
+      <p class="klein">Afvalverwerking komt erbij en rekenen we af volgens de weegbon. De huurduur stemmen we vooraf af. Ook materiaal laten brengen? Dat transport is {{ prijzen.transport.enkel | euroKort }} excl. btw.</p>
+    </div>
+  </div>
+  <ul class="kaarten twee-kolom weetjes">
+    <li><h3>Container op straat?</h3><p>Wij zorgen voor de afzetting. Geef bij je aanvraag aan waar de container moet komen, dan stemmen we de plaatsing vooraf met je af.</p></li>
+    <li><h3>Wat mag erin?</h3><p>Geef de afvalsoort vooraf door en meng afvalstromen alleen na overleg. Andere afvalsoort? Even overleggen welk formaat past. <a href="/diensten/afvoer/" class="link">Bekijk de afvalsoorten</a></p></li>
+  </ul>
+</section>
+<section class="wrap vak" id="opslagcontainer">
+  <div class="twee opslag">
+    <img src="/assets/images/container.svg" alt="Tekening van een 20ft opslagcontainer" width="800" height="440" loading="lazy" />
+    <div>
+      <h2>Opslagcontainer 20ft</h2>
+      <p>Even extra ruimte nodig voor je gereedschap, materialen of spullen tijdens een verbouwing? De container is ongeveer 6 meter lang.</p>
+      <dl class="tarieven">
+        {% for t in [["Per week", prijzen.opslag.week], ["Per maand", prijzen.opslag.maand], ["Per kwartaal", prijzen.opslag.kwartaal]] %}
+        <div><dt>{{ t[0] }}</dt><dd>{{ t[1] | euroKort }}<small>{{ t[1] | inclBtw | euro }} incl. btw</small></dd></div>
+        {% endfor %}
+      </dl>
+      <p><strong>Vanaf 3 maanden brengen en ophalen we gratis</strong>, binnen 15 km van Horst. Huur je korter, dan kost brengen en ophalen samen {{ prijzen.opslag.transport | euroKort }} excl. btw ({{ prijzen.opslag.transport | inclBtw | euro }} incl. btw). Verder dan 15 km is op aanvraag.</p>
+      <a href="/aanvragen/?artikel=20ft%20opslagcontainer%20huren" class="knop">Opslagcontainer aanvragen</a>
+    </div>
+  </div>
+</section>

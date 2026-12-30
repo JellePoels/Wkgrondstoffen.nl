@@ -1,0 +1,48 @@
+---
+layout: dienst.njk
+title: "Zand, teelaarde en granulaat laten bezorgen | WK Grondstoffen & Transport"
+description: "Straatzand, vulzand, teelaarde, menggranulaat en asfaltgranulaat laten bezorgen in Noord-Limburg. Bekijk de prijzen per ton en reken uit hoeveel kuub je nodig hebt."
+kruimel: Aanvoer
+kop: Zand, grond of granulaat nodig?
+intro: Van je eigen tuinpad tot een complete oprit bij een klant. Vertel wat je nodig hebt; wij stemmen de hoeveelheid en levering met je af.
+scripts: [rekenen.js, kuub.js]
+---
+{% import "uitleg.njk" as u %}
+<section class="wrap vak-onder">
+  <ul class="kaarten drie">
+    {% for m in prijzen.materialen %}
+    <li class="kaart" id="{{ m.id }}">
+      <img src="/assets/images/{{ m.id }}.webp" alt="" width="800" height="440"{% if loop.index > 3 %} loading="lazy"{% endif %} />
+      <div>
+        <h2 class="als-h3">{{ m.naam }}</h2>
+        <p>{{ m.kort }}</p>
+        <p class="prijs">{{ m.prijs | euro }} <span>per ton excl. btw</span><small>{{ m.prijs | inclBtw | euro }} incl. btw, exclusief bezorging</small></p>
+        <a href="/aanvragen/?artikel={{ m.naam | urlencode }}" class="knop smal" aria-label="{{ m.naam }} aanvragen">Aanvragen</a>
+        <details class="meer"><summary>Meer over dit materiaal</summary>{{ u.blokken(info.materiaal[m.naam]) }}</details>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="klein" style="margin-top:1.5rem">Prijzen geldig t/m {{ prijzen.geldigTot }}. Bestellen kan in ton of kuub (m³). Kuubs rekenen we om naar een geschat gewicht; de definitieve afrekening volgt het werkelijke gewicht op de weegbon.</p>
+</section>
+
+<section class="zand" id="kuub-berekenen">
+  <div class="wrap vak twee">
+    <div>
+      <h2>Hoeveel kuub heb ik nodig?</h2>
+      <p>Vul de afmetingen van je oppervlak en de gewenste laagdikte in. Zet de uitkomst daarna direct in je aanvraag.</p>
+      <p class="klein">Lengte × breedte × laagdikte = m³. Extra materiaal voor verdichting of verlies is niet meegerekend.</p>
+    </div>
+    <form id="kuub" class="formulier">
+      <label>Materiaal<select name="materiaal">{% for m in prijzen.materialen %}<option>{{ m.naam }}</option>{% endfor %}</select></label>
+      <div class="velden drie-velden">
+        <label>Lengte (m)<input name="lengte" type="number" inputmode="decimal" min="0.01" step="any" placeholder="5" required /></label>
+        <label>Breedte (m)<input name="breedte" type="number" inputmode="decimal" min="0.01" step="any" placeholder="4" required /></label>
+        <label>Dikte (cm)<input name="dikte" type="number" inputmode="decimal" min="0.1" step="any" placeholder="10" required /></label>
+      </div>
+      <p id="kuub-uitkomst" class="uitkomst" role="status">Vul de drie afmetingen in.</p>
+      <button class="knop">Zet in mijn aanvraag</button>
+    </form>
+  </div>
+</section>
+{% include "transport.njk" %}

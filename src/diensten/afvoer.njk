@@ -1,0 +1,41 @@
+---
+layout: dienst.njk
+title: "Grond, puin en afval laten afvoeren | WK Grondstoffen & Transport"
+description: "Afvoer van grond, puin, bouwafval, groenafval, hout en dakleer in Noord-Limburg. Bekijk de innameprijzen per ton en vraag je totaalprijs aan."
+kruimel: Afvoer
+kop: Wij brengen het. Wij voeren het af.
+intro: Geef door wat weg moet. We stemmen de materiaalsoort, hoeveelheid en bereikbaarheid vooraf met je af.
+---
+{% import "uitleg.njk" as u %}
+<section class="wrap smalle vak-onder">
+  <p class="klein">Innameprijzen per ton excl. btw, geldig t/m {{ prijzen.geldigTot }}. Klik op een afvalsoort voor voorbeelden en wat je apart houdt.</p>
+  {% for g in prijzen.afval %}
+  <section class="groep" id="{{ g.id }}">
+    <h2>{{ g.titel }}</h2>
+    <p>{{ g.uitleg }}</p>
+    <div class="soorten">
+      {% for s in g.soorten %}{% if not s.elders %}
+      <details>
+        <summary><span>{{ s.naam }}</span><b>{{ s.prijs | euro }}<small>{{ s.prijs | inclBtw | euro }} incl. btw</small></b></summary>
+        {{ u.blokken(info.afval[s.naam]) }}
+        <a href="/aanvragen/?artikel={{ g.naam | urlencode }}&amp;soort={{ s.naam | urlencode }}" class="link">Afvoer aanvragen</a>
+      </details>
+      {% endif %}{% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+</section>
+<section class="zand">
+  <div class="wrap vak twee">
+    <div>
+      <h2>Twijfel over de inhoud?</h2>
+      <p>Stuur een foto via WhatsApp. Dan bevestigen we welke afvalsoort en welk tarief passen.</p>
+      <a href="{{ site.whatsapp }}" target="_blank" rel="noopener" class="knop groen">{{ u.whatsapp() }} Stuur een foto</a>
+    </div>
+    <div>
+      <h2>Hoe rekenen we af?</h2>
+      <p>Op het werkelijke gewicht volgens de weegbon. De hoeveelheid die je doorgeeft is een schatting voor de planning en de prijsindicatie. Acceptatie en tarief stemmen we vooraf af op de samenstelling van het afval.</p>
+    </div>
+  </div>
+</section>
+{% include "transport.njk" %}

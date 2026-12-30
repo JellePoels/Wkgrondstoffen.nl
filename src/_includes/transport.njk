@@ -1,0 +1,10 @@
+<section class="wrap vak">
+  <div class="paneel">
+    <h2>Transport</h2>
+    <dl class="tarieven">
+      <div><dt>Alleen aanvoer of alleen afvoer</dt><dd>{{ prijzen.transport.enkel | euroKort }}<small>{{ prijzen.transport.enkel | inclBtw | euro }} incl. btw</small></dd></div>
+      <div><dt>Aanvoer en afvoer samen</dt><dd>{{ prijzen.transport.gecombineerd | euroKort }}<small>{{ prijzen.transport.gecombineerd | inclBtw | euro }} incl. btw</small></dd></div>
+    </dl>
+    <p class="klein">Per aanvraag, excl. btw, binnen Noord-Limburg. Daarbuiten is transport op aanvraag. Bij meerdere ritten stemmen we de prijs vooraf af.</p>
+  </div>
+</section>

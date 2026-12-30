@@ -1,0 +1,394 @@
+{
+  "materiaal": {
+    "Straatzand": [
+      [
+        "Wat is het?",
+        "Zand om een vlak zandbed te maken direct onder je bestrating."
+      ],
+      [
+        "Waar gebruik je het voor?",
+        "Onder tegels of klinkers van een terras, tuinpad of oprit. Je verdeelt het zand, verdicht het en maakt het vlak voordat de bestrating erop gaat."
+      ],
+      [
+        "Goed om te weten",
+        "De benodigde laagdikte hangt af van je ondergrond en de belasting. Geef je klus door, dan denken we mee over de opbouw."
+      ]
+    ],
+    "Menggranulaat 0/16,5": [
+      [
+        "Wat is het?",
+        "Gebroken, gerecycled steenachtig materiaal, zoals beton en metselwerk. De korrelmaat 0/16,5 mm bestaat uit fijne deeltjes en steentjes tot ongeveer 16,5 mm."
+      ],
+      [
+        "Waar gebruik je het voor?",
+        "Als funderingslaag onder bestrating, bijvoorbeeld onder een terras, tuinpad of oprit. Het materiaal moet goed worden verdicht."
+      ],
+      [
+        "Goed om te weten",
+        "Deze uitvoering is fijner dan 0/31,5. Welke laagdikte je nodig hebt, hangt af van de ondergrond en het gebruik."
+      ]
+    ],
+    "Menggranulaat 0/31,5": [
+      [
+        "Wat is het?",
+        "Een mengsel van gebroken beton en metselwerk. Korrelmaat 0/31,5 mm betekent een mix van fijne deeltjes en grovere steentjes tot ongeveer 31,5 mm."
+      ],
+      [
+        "Waar gebruik je het voor?",
+        "Voor een stevige funderingslaag onder bestrating, zoals een oprit of erf. Na aanbrengen wordt de laag verdicht."
+      ],
+      [
+        "Goed om te weten",
+        "Dit menggranulaat is grover dan 0/16,5. Bespreek je ondergrond en de belasting, dan stemmen we de hoeveelheid en toepassing af."
+      ]
+    ],
+    "Teelaarde": [
+      [
+        "Wat is het?",
+        "Afgezeefde grond L-N 0–20. De grond is gezeefd om grove delen te verwijderen; 0–20 verwijst naar de zeefmaat van 20 mm."
+      ],
+      [
+        "Waar gebruik je het voor?",
+        "Voor het aanvullen en op hoogte brengen van borders, plantvakken of een tuin. Geef aan als je er een gazon of beplanting in wilt aanleggen."
+      ],
+      [
+        "Goed om te weten",
+        "De voedingsbehoefte verschilt per plant en toepassing. We stemmen vooraf af of deze grond bij jouw tuinproject past."
+      ]
+    ],
+    "Vulzand": [
+      [
+        "Wat is het?",
+        "Zand dat je gebruikt om ruimte op te vullen of een terrein hoger te maken."
+      ],
+      [
+        "Waar gebruik je het voor?",
+        "Voor het aanvullen van gaten en sleuven of het ophogen van een terrein. Breng het in lagen aan en stem de verdichting af op je klus."
+      ],
+      [
+        "Goed om te weten",
+        "Voor het vlakke zandbed direct onder tegels of klinkers kies je straatzand. Geef de oppervlakte en laagdikte door voor de benodigde kuubs."
+      ]
+    ],
+    "Asfaltgranulaat 0/31,5": [
+      [
+        "Wat is het?",
+        "Gebroken of gefreesd oud asfalt: steentjes en zand met bitumen eraan. De korrelmaat is 0/31,5 mm."
+      ],
+      [
+        "Waar gebruik je het voor?",
+        "Als funderingsmateriaal of halfverharding, bijvoorbeeld voor een pad, oprit of erf, als het materiaal bij die toepassing past."
+      ],
+      [
+        "Goed om te weten",
+        "Je krijgt los granulaat. Geef je toepassing en locatie door, dan stemmen we de geschiktheid, laagopbouw en verdichting vooraf af."
+      ]
+    ]
+  },
+  "afval": {
+    "Gemengd schoon puin < 50 × 50 × 50 cm": [
+      [
+        "Wat is het?",
+        "Een mix van steenachtig sloopmateriaal in stukken kleiner dan 50 × 50 × 50 cm."
+      ],
+      [
+        "Voorbeelden",
+        "Bakstenen, tegels, klinkers en stukken beton van een verbouwing of verwijderde bestrating."
+      ],
+      [
+        "Wat houd je apart?",
+        "Houd hout, plastic, gips, gasbeton en dakleer apart. Asbest hoort hier niet bij. Meld zand en andere bijmenging vooraf."
+      ]
+    ],
+    "Gemengd schoon puin > 50 × 50 × 50 cm": [
+      [
+        "Wat is het?",
+        "Gemengd steenachtig puin met grote brokken die boven de maat 50 × 50 × 50 cm uitkomen."
+      ],
+      [
+        "Voorbeelden",
+        "Grote stukken metselwerk, beton of opgebroken bestrating. Geef de grootste afmetingen door voor het laden en verwerken."
+      ],
+      [
+        "Wat houd je apart?",
+        "Houd hout, plastic, gips, gasbeton en dakleer apart. Asbest hoort hier niet bij. Meld zand en andere bijmenging vooraf."
+      ]
+    ],
+    "Gemengd schoon puin — maximaal 20% zand": [
+      [
+        "Wat is het?",
+        "Een mix van stenen, tegels en beton met zand ertussen. Bij deze tariefregel mag de partij maximaal 20% zand bevatten."
+      ],
+      [
+        "Voorbeelden",
+        "Opgebroken bestrating waarbij een deel van het zandbed is meegekomen."
+      ],
+      [
+        "Wat houd je apart?",
+        "Hout, plastic, gips, gasbeton, dakleer en ander afval horen niet bij deze puin-zandmix. Asbest hoort hier niet bij. Meer dan 20% zand? Kies de bijbehorende tariefregel."
+      ]
+    ],
+    "Gemengd schoon puin — meer dan 20% zand": [
+      [
+        "Wat is het?",
+        "Gemengd steenachtig puin met meer dan 20% zand. Het gaat om stenen, tegels of beton met een flinke hoeveelheid zand ertussen."
+      ],
+      [
+        "Voorbeelden",
+        "Een uitgegraven puinlaag of oude bestrating waarbij veel zand is meegekomen. Geef de geschatte verhouding door."
+      ],
+      [
+        "Wat houd je apart?",
+        "Grond en overige afvalstoffen apart melden. Hout, plastic, gips, gasbeton, dakleer en asbest horen niet bij deze puin-zandmix."
+      ]
+    ],
+    "Zuiver betonpuin < 50 × 50 × 50 cm": [
+      [
+        "Wat is het?",
+        "Apart gehouden betonpuin in stukken kleiner dan 50 × 50 × 50 cm."
+      ],
+      [
+        "Voorbeelden",
+        "Gebroken betontegels, betonbanden of beton uit een vloer of fundering."
+      ],
+      [
+        "Wat houd je apart?",
+        "Houd bakstenen, tegels van keramiek, gips, gasbeton, hout en plastic apart. Asbest hoort hier niet bij. Meld wapening en andere bijmenging vooraf."
+      ]
+    ],
+    "Zuiver grof betonpuin > 50 × 50 × 50 cm": [
+      [
+        "Wat is het?",
+        "Apart gehouden betonpuin met grote stukken boven de maat 50 × 50 × 50 cm."
+      ],
+      [
+        "Voorbeelden",
+        "Grote brokken uit een betonvloer, fundering of betonplaat. Geef de afmetingen en eventuele wapening door."
+      ],
+      [
+        "Wat houd je apart?",
+        "Houd bakstenen, tegels van keramiek, gips, gasbeton, hout en plastic apart. Asbest hoort hier niet bij. Meld wapening en andere bijmenging vooraf."
+      ]
+    ],
+    "Betonpuin — maximaal 20% zand": [
+      [
+        "Wat is het?",
+        "Een partij betonpuin met maximaal 20% zand erbij. Het steenachtige deel bestaat uit beton."
+      ],
+      [
+        "Voorbeelden",
+        "Opgebroken betontegels of betonstukken waarbij zand uit de onderlaag is meegekomen."
+      ],
+      [
+        "Wat houd je apart?",
+        "Bakstenen, keramische tegels, gips, hout en plastic apart houden. Asbest hoort hier niet bij. Meer zand of andere bijmenging? Geef dat vooraf door."
+      ]
+    ],
+    "Bouw- en sloopafval — 70% recyclebaar, 30% niet recyclebaar": [
+      [
+        "Wat is het?",
+        "Gemengd afval van een verbouwing of sloopklus. Voor deze tariefregel bestaat de mix uit minimaal 70% recyclebaar en maximaal 30% niet-recyclebaar materiaal."
+      ],
+      [
+        "Voorbeelden",
+        "Een mix van stenen, tegels, betonpuin, A/B-hout, metaal en harde kunststoffen, met een beperkt aandeel overige restmaterialen."
+      ],
+      [
+        "Wat geef je apart door?",
+        "Gips, isolatie en dakleer vooraf melden; daarvoor kunnen aparte afvalstromen gelden. Asbest, chemisch afval, accu’s en elektrische apparaten horen niet in deze gemengde stroom."
+      ]
+    ],
+    "Bouw- en sloopafval — niet recyclebaar": [
+      [
+        "Wat is het?",
+        "Gemengd verbouwingsafval dat onvoldoende te sorteren is voor het tarief met minimaal 70% recyclebaar materiaal."
+      ],
+      [
+        "Voorbeelden",
+        "Sterk gemengde of aan elkaar vastzittende resten van verschillende bouwmaterialen. Stuur een foto, dan beoordelen we welke tariefregel past."
+      ],
+      [
+        "Wat geef je apart door?",
+        "Isolatie en dakleer kunnen onder een aparte afvalstroom vallen. Asbest, chemisch afval, accu’s en elektrische apparaten horen niet in deze gemengde stroom."
+      ]
+    ],
+    "Bedrijfsafval": [
+      [
+        "Wat is het?",
+        "Gewoon restafval van een winkel, kantoor of werkplaats, nadat de materialen die apart gerecycled kunnen worden eruit zijn gehaald."
+      ],
+      [
+        "Voorbeelden",
+        "Kleine gemengde restjes en niet-recyclebare verpakkingen uit de dagelijkse bedrijfsvoering."
+      ],
+      [
+        "Wat houd je apart?",
+        "Papier, karton, metaal en hout zo veel mogelijk scheiden. Grote meubels, bouwpuin en isolatie apart doorgeven. Chemisch afval, vloeistoffen, gasflessen, accu’s en elektrische apparaten horen hier niet bij."
+      ]
+    ],
+    "Grof bedrijfsafval": [
+      [
+        "Wat is het?",
+        "Grote stukken bedrijfsafval die voor verwerking eerst kleiner gemaakt moeten worden."
+      ],
+      [
+        "Voorbeelden",
+        "Afgedankte meubels of grote rollen folie. Geef de materialen en afmetingen door en stuur liefst een foto."
+      ],
+      [
+        "Wat geef je apart door?",
+        "Matrassen, elektrische apparaten, accu’s en gevaarlijk afval vallen niet vanzelf onder dit tarief. Houd die apart en meld ze vooraf."
+      ]
+    ],
+    "Volumineus afval": [
+      [
+        "Wat is het?",
+        "Licht afval dat veel ruimte inneemt in verhouding tot het gewicht. Het gaat vaak om isolatiemateriaal."
+      ],
+      [
+        "Voorbeelden",
+        "Piepschuim (EPS/tempex), glaswol, steenwol en PUR/PIR-isolatieplaten. Geef het precieze materiaal door."
+      ],
+      [
+        "Wat houd je apart?",
+        "Puin, grond, hout, groenafval en dakleer apart houden. Grote meubels vallen niet automatisch onder deze categorie. Asbest en chemisch afval horen hier niet bij."
+      ]
+    ],
+    "Schoon dakleer": [
+      [
+        "Wat is het?",
+        "Apart gehouden bitumineuze dakbedekking: de banen of stukken dakleer van bijvoorbeeld een plat dak."
+      ],
+      [
+        "Voorbeelden",
+        "Losse snijresten of verwijderde dakbedekking zonder meegekomen hout, isolatie of ander sloopafval."
+      ],
+      [
+        "Wat geef je apart door?",
+        "Zit er hout, isolatie of grind aan? Meld dat vooraf; vervuild dakleer heeft een andere tariefregel. Teerhoudende dakbedekking en asbest horen niet bij deze stroom."
+      ]
+    ],
+    "Dakleer vervuild met hout e.d.": [
+      [
+        "Wat is het?",
+        "Verwijderde dakbedekking waar nog andere dakmaterialen aan vastzitten of doorheen zitten."
+      ],
+      [
+        "Voorbeelden",
+        "Dakleer met stukken houten dakbeschot of aangehechte isolatie. Geef aan wat eraan zit en hoeveel, dan bevestigen we de juiste verwerking."
+      ],
+      [
+        "Wat houd je apart?",
+        "Overig verbouwingsafval apart houden. Teerhoudende dakbedekking en asbest apart melden; die vallen niet automatisch onder dit tarief."
+      ]
+    ],
+    "Rubber / banden": [
+      [
+        "Wat is het?",
+        "Afgedankte rubberproducten en banden die apart worden ingezameld."
+      ],
+      [
+        "Voorbeelden",
+        "Gebruikte voertuigbanden of rubberresten. Geef het soort rubber, de aantallen en de afmetingen door."
+      ],
+      [
+        "Goed om te weten",
+        "Banden met velg, grote landbouw- of vrachtwagenbanden en rubber met andere materialen vooraf melden. We bevestigen of ze binnen deze tariefregel passen."
+      ]
+    ],
+    "Groenafval / houtafval": [
+      [
+        "Wat is het?",
+        "Plantaardig afval uit tuinonderhoud, inclusief houtachtig snoeimateriaal."
+      ],
+      [
+        "Voorbeelden",
+        "Takken, snoeihout, bladeren, gras en plantenresten. Boomstammen, stronken en veel aanhangende grond vooraf melden."
+      ],
+      [
+        "Wat houd je apart?",
+        "Grond, stenen, plastic en ander afval apart houden. Planken, pallets en geschilderd hout vallen onder A/B-hout; geïmpregneerd hout apart melden."
+      ]
+    ],
+    "A/B-hout": [
+      [
+        "Wat is het?",
+        "A-hout is schoon, onbehandeld hout. B-hout is bijvoorbeeld geverfd, gelakt of verlijmd hout en plaatmateriaal."
+      ],
+      [
+        "Voorbeelden",
+        "Onbehandelde pallets, planken, balken, houten deuren, kozijnen, spaanplaat en MDF."
+      ],
+      [
+        "Wat houd je apart?",
+        "Geïmpregneerd hout, zoals bepaalde schuttingdelen en bielzen, valt onder C-hout. Houd dat apart. Ook glas, bekleding, groenafval en ander afval horen niet bij A/B-hout."
+      ]
+    ],
+    "Grond — klasse onbekend": [
+      [
+        "Wat is het?",
+        "Afgegraven grond waarvan de milieukwaliteit nog niet is vastgesteld of waarvoor de juiste gegevens nog ontbreken."
+      ],
+      [
+        "Voorbeelden",
+        "Grond die vrijkomt bij het uitgraven van een tuin, oprit of sleuf. Geef aan waar de grond vandaan komt en of er onderzoek beschikbaar is."
+      ],
+      [
+        "Goed om te weten",
+        "Onbekende klasse betekent niet automatisch schone grond. We stemmen eerst af of de partij kan worden aangenomen en welke informatie nodig is. Puin, wortels, afval of verdachte vervuiling vooraf melden."
+      ]
+    ],
+    "Mengpuin": [
+      [
+        "Wat is het?",
+        "Een mix van steenachtig afval, zoals beton, bakstenen, tegels en keramische materialen."
+      ],
+      [
+        "Voorbeelden",
+        "Puin van oude bestrating, een gesloopt muurtje of een verbouwing. Geef de grootte van de brokken en de hoeveelheid zand erbij door; dat bepaalt welke tariefregel past."
+      ],
+      [
+        "Wat houd je apart?",
+        "Houd hout, plastic, gips, gasbeton en dakleer apart. Asbest hoort hier niet bij. Meld zand en andere bijmenging vooraf."
+      ]
+    ]
+  },
+  "verhuur": {
+    "Afvalcontainer huren": [
+      [
+        "Wat is het?",
+        "Een container waarin je op locatie een afgesproken afvalsoort verzamelt. Wij brengen de container en halen hem na afloop weer op."
+      ],
+      [
+        "Welke inhoud en maat?",
+        "Voor puin en grond: 12 m³. Voor bouw- en sloopafval, groenafval en volumineus afval: 26 of 40 m³. Geef de afvalsoort vooraf door; meng verschillende afvalstromen alleen na overleg."
+      ],
+      [
+        "Wat zit bij de huur?",
+        "€130 excl. btw per container, inclusief containertransport. Afvalverwerking komt erbij en wordt afgerekend volgens de weegbon. De huurduur stemmen we vooraf af."
+      ],
+      [
+        "Waar komt hij te staan?",
+        "Geef de plaatsingsplek en bereikbaarheid door. Moet de container op straat staan? Dan zorgen wij voor de afzetting."
+      ]
+    ],
+    "20ft opslagcontainer huren": [
+      [
+        "Wat is het?",
+        "Een container voor tijdelijke opslag van bijvoorbeeld gereedschap, bouwmaterialen of andere spullen. 20ft is de lengtemaat: ongeveer 6 meter."
+      ],
+      [
+        "Waar gebruik je hem voor?",
+        "Extra opslagruimte tijdens een verbouwing, een project of bij je bedrijf. Geef door wat je wilt opslaan en waar de container moet komen."
+      ],
+      [
+        "Wat kost de huur?",
+        "€75 per week, €175 per maand of €425 per kwartaal, exclusief btw. Geef de gewenste huurperiode door bij je aanvraag."
+      ],
+      [
+        "Brengen en ophalen",
+        "Vanaf 3 maanden huur gratis binnen 15 km van Horst. Bij kortere huur kost brengen en ophalen samen €150 excl. btw binnen die afstand. Daarbuiten op aanvraag."
+      ]
+    ]
+  }
+}

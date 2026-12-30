@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ title }}</title>
+    <meta name="description" content="{{ description }}" />
+    {% if noindex %}<meta name="robots" content="noindex, follow" />{% else %}<link rel="canonical" href="{{ page.url | absoluteUrl(site.url) }}" />{% endif %}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="{{ site.name }}" />
+    <meta property="og:locale" content="nl_NL" />
+    <meta property="og:title" content="{{ title }}" />
+    <meta property="og:description" content="{{ description }}" />
+    <meta property="og:url" content="{{ page.url | absoluteUrl(site.url) }}" />
+    <meta property="og:image" content="{{ '/assets/images/og.png' | absoluteUrl(site.url) }}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/assets/images/icoon.png" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+    <script type="application/ld+json">{{ {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": site.name,
+      "legalName": site.eigenaar,
+      "url": site.url,
+      "image": "/assets/images/og.png" | absoluteUrl(site.url),
+      "telephone": site.tel,
+      "email": site.email,
+      "address": { "@type": "PostalAddress", "streetAddress": site.straat, "postalCode": site.postcode, "addressLocality": site.plaats, "addressRegion": "Limburg", "addressCountry": "NL" },
+      "areaServed": [{ "@type": "AdministrativeArea", "name": "Noord-Limburg" }, { "@type": "AdministrativeArea", "name": "Horst aan de Maas" }],
+      "identifier": { "@type": "PropertyValue", "name": "KvK", "value": site.kvk }
+    } | json | safe }}</script>
+  </head>
+  <body>
+    <a href="#inhoud" class="overslaan">Naar de inhoud</a>
+    <header class="kop">
+      <div class="wrap">
+        <a href="/" class="logo" aria-label="{{ site.name }}, naar de homepage"><img src="/assets/images/logo.svg" alt="" width="195" height="42" /></a>
+        {% macro menu(site, page) %}
+        <ul>
+          {% for item in site.nav %}
+          <li><a href="{{ item.url }}"{% if item.url == page.url or (item.url != "/" and page.url and page.url.startsWith(item.url)) %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+          {% endfor %}
+        </ul>
+        {% endmacro %}
+        <nav class="balk" aria-label="Hoofdnavigatie">{{ menu(site, page) }}</nav>
+        <a href="/aanvragen/" class="knop kop-knop">Prijs aanvragen</a>
+        {# Telefoonmenu met een native <details>: geen script nodig. #}
+        <details class="uitklap">
+          <summary aria-label="Menu openen en sluiten"><span></span><span></span><span></span></summary>
+          <nav aria-label="Hoofdnavigatie">{{ menu(site, page) }}<a href="/aanvragen/" class="knop">Prijs aanvragen</a></nav>
+        </details>
+      </div>
+    </header>
+
+    <main id="inhoud">{{ content | safe }}</main>
+
+    <footer class="voet">
+      <div class="wrap voet-raster">
+        <div>
+          <img src="/assets/images/logo-licht.svg" alt="{{ site.name }}" width="195" height="42" loading="lazy" />
+          <p>Gemeente Horst aan de Maas, Noord-Limburg.<br />{{ site.slogan }}</p>
+        </div>
+        <div>
+          <h2>Diensten</h2>
+          <ul>
+            {% for d in site.diensten %}<li><a href="{{ d.url }}">{{ d.naam }}</a></li>{% endfor %}
+            <li><a href="/aanvragen/">Prijs aanvragen</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="tel:{{ site.tel }}">{{ site.phone }}</a></li>
+            <li><a href="{{ site.whatsapp }}" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="wrap voet-slot">© {% year %} {{ site.name }}, {{ site.eigenaar }}. KvK {{ site.kvk }}.</p>
+    </footer>
+    {% for s in scripts %}<script src="/assets/js/{{ s }}" defer></script>{% endfor %}
+  </body>
+</html>

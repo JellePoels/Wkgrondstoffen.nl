@@ -1,0 +1,94 @@
+---
+layout: basis.njk
+title: "Prijs aanvragen | WK Grondstoffen & Transport"
+description: "Stel je aanvraag samen voor zand, afvoer of een container. Je ziet direct een prijsindicatie en verstuurt je aanvraag via WhatsApp."
+scripts: [rekenen.js, aanvraag.js]
+---
+{% import "uitleg.njk" as u %}
+<div class="wrap paginakop">
+  <h1>Wat moet er komen of weg?</h1>
+  <p class="intro">Vul je klus in en bekijk de geschatte prijs. Je verstuurt je aanvraag via WhatsApp, daarna spreken we samen de prijs en planning af.</p>
+</div>
+<noscript><p class="wrap">Dit formulier werkt alleen met JavaScript. <a href="{{ site.whatsapp }}">Stuur je aanvraag via WhatsApp</a> of bel {{ site.phone }}.</p></noscript>
+<form id="aanvraag" class="wrap aanvraag" hidden>
+  <div class="formulier">
+    <section>
+      <h2><span>1</span> Wat heb je nodig?</h2>
+      <div id="regels"></div>
+      <button type="button" class="knop rand" id="toevoegen">+ Nog iets toevoegen</button>
+    </section>
+    <section>
+      <h2><span>2</span> Waar en wanneer?</h2>
+      <label>Werkgebied<select id="gebied" required><option value="">Waar is de klus?</option><option value="local">Noord-Limburg</option><option value="outside">Buiten Noord-Limburg</option><option value="unknown">Ik weet het niet zeker</option></select></label>
+      <label>Plaats<input id="plaats" required maxlength="100" autocomplete="address-level2" /></label>
+      <div class="velden straat">
+        <label>Straat<input id="straat" required maxlength="150" /></label>
+        <label>Huisnummer<input id="huisnummer" required maxlength="30" /></label>
+      </div>
+      <div class="velden">
+        <label>Gewenste dag<input id="datum" type="date" required /></label>
+        <label>Dagdeel<select id="dagdeel" required><option value="">Kies een dagdeel</option><option>Ochtend, 07:00–12:00</option><option>Middag, 12:00–17:00</option><option>Vroege service, vóór 07:00, in overleg</option><option>Late service, na 17:00, in overleg</option></select></label>
+      </div>
+      <p class="klein">Je voorkeur is pas definitief na onze bevestiging.</p>
+    </section>
+    <section>
+      <h2><span>3</span> Wie ben je?</h2>
+      <div class="velden">
+        <label>Naam<input id="naam" required maxlength="100" autocomplete="name" /></label>
+        <label>Bedrijfsnaam <i>(optioneel)</i><input id="bedrijf" maxlength="150" autocomplete="organization" /></label>
+      </div>
+      <label>Toelichting <i>(optioneel)</i><input id="toelichting" maxlength="300" placeholder="Bijv. afmetingen, losplek of huurduur" /></label>
+    </section>
+  </div>
+  <aside class="som">
+    <h2>Prijsindicatie</h2>
+    <p id="som-leeg">Kies een materiaal of dienst, dan rekenen we mee.</p>
+    <div id="som" aria-live="polite" hidden>
+      <dl>
+        <div><dt>Artikelen</dt><dd id="som-artikelen"></dd></div>
+        <div><dt id="som-transport-label"></dt><dd id="som-transport"></dd></div>
+        <div><dt>21% btw</dt><dd id="som-btw"></dd></div>
+        <div class="totaal"><dt>Totaal incl. btw</dt><dd id="som-totaal"></dd></div>
+      </dl>
+      <p id="som-let-op" class="let-op"></p>
+    </div>
+    <button class="knop groen">{{ u.whatsapp() }} Verstuur via WhatsApp</button>
+    <p class="klein">Vrijblijvend. WhatsApp opent met jouw aanvraag en je verstuurt het bericht zelf. De levering is pas definitief na onze bevestiging. Gewichten rekenen we af volgens de weegbon.</p>
+  </aside>
+</form>
+<template id="regel">
+  <fieldset class="regel">
+    <legend></legend>
+    <button type="button" class="weg" data-weg>Verwijderen</button>
+    <label>Materiaal of dienst
+      <select data-veld="artikel" required>
+        <option value="">Kies aanvoer, afvoer of verhuur</option>
+        <optgroup label="Aanvoer">{% for m in prijzen.materialen %}<option>{{ m.naam }}</option>{% endfor %}</optgroup>
+        <optgroup label="Afvoer">{% for g in prijzen.afval %}<option>{{ g.naam }}</option>{% endfor %}</optgroup>
+        <optgroup label="Verhuur"><option>Afvalcontainer huren</option><option>20ft opslagcontainer huren</option></optgroup>
+        <option>Andere dienst</option>
+      </select>
+    </label>
+    <div data-blok="soort"><label>Welke afvalsoort?<select data-veld="soort"></select></label></div>
+    <p class="hulp" data-uitleg></p>
+    <div data-blok="container">
+      <label>Afvalsoort in de container<select data-veld="containersoort" required><option value="">Kies een afvalsoort</option>{% for s in prijzen.containerSoorten %}<option value="{{ s.id }}">{{ s.naam }}</option>{% endfor %}</select></label>
+      <div class="velden">
+        <label>Formaat<select data-veld="maat" required></select></label>
+        <label>Waar komt de container?<select data-veld="plek" required><option value="">Kies de plek</option><option>Eigen terrein</option><option>Op straat</option><option>Nog te bepalen</option></select></label>
+      </div>
+      <p class="hulp" data-straat hidden>Komt de container op straat? Wij zorgen voor de afzetting.</p>
+    </div>
+    <div data-blok="aantal">
+      <div class="velden">
+        <label>Hoeveelheid<input data-veld="aantal" type="number" inputmode="decimal" min="0.01" max="10000" step="0.01" placeholder="Bijv. 3,5" /></label>
+        <label>Eenheid<select data-veld="eenheid"><option value="m3">m³ (kuub)</option><option value="ton">Ton</option></select></label>
+      </div>
+      <label class="vink"><input type="checkbox" data-veld="onbekend" /> Hoeveelheid nog onbekend</label>
+    </div>
+    <div data-blok="gewicht"><label>Geschat gewicht in ton <i>(optioneel)</i><input data-veld="gewicht" type="number" inputmode="decimal" min="0.01" max="10000" step="0.01" placeholder="Bijv. 2" /></label><p class="hulp">Bij afval hangt het gewicht per kuub af van de inhoud. Laat dit leeg om het samen af te stemmen.</p></div>
+    <label>Opmerking <i>(optioneel)</i><input data-veld="opmerking" maxlength="300" placeholder="Bijv. afmetingen of huurduur" /></label>
+    <p class="regelprijs" data-prijs></p>
+  </fieldset>
+</template>
+<script type="application/json" id="gegevens">{{ { prijzen: prijzen, uitleg: uitleg, whatsapp: site.whatsapp } | json | safe }}</script>
