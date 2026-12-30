@@ -7,6 +7,10 @@ alle teksten, prijzen en rekenregels zijn daarvan overgenomen op 30-12-2026.
 |---|---|
 | Home | `/` |
 | Diensten | `/diensten/`, `/diensten/aanvoer/`, `/diensten/afvoer/`, `/diensten/containers/` |
+| Per product | `/straatzand/`, `/menggranulaat/`, `/teelaarde/`, `/vulzand/`, `/asfaltgranulaat/`, `/grond-afvoeren/`, `/puin-afvoeren/`, `/afvalcontainer-huren/`, `/opslagcontainer-huren/` |
+| Per gemeente | `/werkgebied/` en daaronder Horst aan de Maas, Venray, Venlo, Peel en Maas |
+| Na de aanvraag (noindex) | `/aanvraag-klaar/` |
+| Voor AI-assistenten | `/llms.txt` |
 | Over ons | `/over-ons/` |
 | Contact | `/contact/` |
 | Algemene voorwaarden, privacy | `/algemene-voorwaarden/`, `/privacyverklaring/` |

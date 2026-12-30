@@ -15,6 +15,27 @@ export default function (cfg) {
   cfg.addFilter("euroKort", (c) => (c % 100 ? euro(c) : "€" + c / 100));
   cfg.addFilter("inclBtw", (c) => c + Math.round(c * 0.21));
 
+  /** Gestructureerde gegevens; alleen feiten die ook zichtbaar op de pagina staan. */
+  cfg.addFilter("landingSchema", (p, site) => {
+    const bedrijf = { "@id": `${site.url}/#bedrijf` };
+    const plaats = p.soort === "plaats";
+    const ouder = plaats ? ["Werkgebied", "/werkgebied/"] : ["Diensten", "/diensten/"];
+    const kruimels = [["Home", "/"], ouder, [p.naam, p.url]];
+    const graaf = [
+      { "@type": "BreadcrumbList", itemListElement: kruimels.map(([name, u], i) => ({ "@type": "ListItem", position: i + 1, name, item: site.url + u })) },
+      { "@type": "FAQPage", mainEntity: p.vragen.map(([name, text]) => ({ "@type": "Question", name, acceptedAnswer: { "@type": "Answer", text } })) },
+    ];
+    if (p.materiaal) graaf.push({
+      "@type": "Product", name: p.aanvraag, description: p.description, image: `${site.url}/assets/images/${p.beeld}.webp`,
+      offers: {
+        "@type": "Offer", url: site.url + p.url, price: (p.prijs / 100).toFixed(2), priceCurrency: "EUR", seller: bedrijf,
+        priceSpecification: { "@type": "UnitPriceSpecification", price: (p.prijs / 100).toFixed(2), priceCurrency: "EUR", unitText: "ton", valueAddedTaxIncluded: false },
+      },
+    });
+    else graaf.push({ "@type": "Service", name: p.kop, description: p.description, provider: bedrijf, areaServed: plaats ? `Gemeente ${p.gemeente}` : "Noord-Limburg" });
+    return { "@context": "https://schema.org", "@graph": graaf };
+  });
+
   return {
     dir: { input: "src", output: "_site" },
     htmlTemplateEngine: "njk",

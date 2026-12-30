@@ -21,6 +21,7 @@ scripts: [rekenen.js, kuub.js]
         <p>{{ m.kort }}</p>
         <p class="prijs">{{ m.prijs | euro }} <span>per ton excl. btw</span><small>{{ m.prijs | inclBtw | euro }} incl. btw, exclusief bezorging</small></p>
         <a href="/aanvragen/?artikel={{ m.naam | urlencode }}" class="knop smal" aria-label="{{ m.naam }} aanvragen">Aanvragen</a>
+        {% for q in landingen %}{% if q.materiaal == m.id or (q.slug == "menggranulaat" and m.id == "menggranulaat-0-16") %}<p><a href="{{ q.url }}" class="link">Hoeveel heb ik nodig?</a></p>{% endif %}{% endfor %}
         <details class="meer"><summary>Meer over dit materiaal</summary>{{ u.blokken(info.materiaal[m.naam]) }}</details>
       </div>
     </li>

@@ -163,9 +163,23 @@ main { flex: 1; }
 .gegevens div { display: grid; grid-template-columns: 11rem 1fr; gap: 1rem; padding: 0.7rem 0; border-bottom: 1px solid var(--lijn); }
 .gegevens dt { color: var(--grijs); }
 .gegevens dd { overflow-wrap: anywhere; }
+/* Pagina's per product en per gemeente */
+.landkop { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 2rem 4rem; align-items: center; }
+.landkop img { width: 100%; aspect-ratio: 20 / 13; object-fit: cover; border-radius: 10px; }
+.leestekst .soorten { padding-left: 1.25rem; }
+.leestekst .soorten p { margin-top: 0; padding-bottom: 1rem; }
+.leestekst .soorten details[open] { padding-bottom: 0; }
+.leestekst .soorten summary { grid-template-columns: 1fr 1.2rem; font-weight: 600; }
+.leestekst .maten { padding: 0; list-style: none; }
+.tabel { overflow-x: auto; margin: 1rem 0; background: #fff; border-radius: 10px; }
+.tabel table { width: 100%; border-collapse: collapse; }
+.tabel th, .tabel td { padding: 0.7rem 1rem; border-bottom: 1px solid var(--lijn); text-align: left; white-space: nowrap; }
+.tabel tr:last-child > * { border-bottom: 0; }
+.tabel small { display: block; color: var(--grijs); }
 .andere { padding-bottom: 4rem; }
 .andere h2 { font-size: 1.5rem; margin-bottom: 1rem; }
 .andere ul { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.andere ul.drie { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .andere a { display: block; padding: 1.1rem 1.4rem; background: #fff; border-left: 4px solid var(--rood); border-radius: 6px; text-decoration: none; }
 .andere a:hover strong { text-decoration: underline; }
 .andere span { display: block; color: var(--grijs); }
@@ -202,9 +216,10 @@ main { flex: 1; }
 
 /* Voet */
 .voet { background: var(--zand); padding-block: 3.2rem 1.6rem; }
-.voet-raster { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2.5rem; }
+.voet-raster { display: grid; grid-template-columns: 1.7fr repeat(4, 1fr); gap: 2.5rem 2rem; }
 .voet h2 { margin-bottom: 0.6rem; font-size: 1.05rem; letter-spacing: 0; }
 .voet a { display: inline-block; padding: 0.3rem 0; text-decoration: none; }
+.voet h2 a { padding: 0; }
 .voet a:hover { text-decoration: underline; }
 .voet-slot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.3rem 1.5rem; margin: 2.5rem auto 0; font-size: 0.9rem; }
 .voet-slot a { margin-right: 1.2rem; }
@@ -221,6 +236,8 @@ main { flex: 1; }
 @media (max-width: 60rem) {
   .kaarten.drie { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .aanvraag { grid-template-columns: 1fr; }
+  .voet-raster { grid-template-columns: repeat(4, 1fr); }
+  .voet-raster > :first-child { grid-column: 1 / -1; }
   .som { position: static; }
   .twee { gap: 2.2rem; }
   .kop .wrap { gap: 1.4rem; }
@@ -238,7 +255,8 @@ main { flex: 1; }
   .kern, .appen { grid-template-columns: minmax(0, 1fr); }
   .kern a:not(.link) { grid-template-columns: 6rem 1fr auto; gap: 1rem; padding-right: 1rem; }
   .kopfoto { aspect-ratio: 16 / 10; }
-  .kaarten.drie, .twee, .twee-kolom, .andere ul { grid-template-columns: 1fr; }
+  .kaarten.drie, .twee, .twee-kolom, .andere ul, .andere ul.drie, .landkop { grid-template-columns: minmax(0, 1fr); }
+  .tabel th, .tabel td { padding: 0.6rem 0.7rem; font-size: 0.95rem; }
   .klik h3 { font-size: 1.35rem; }
   .klik > div { padding: 1.1rem 1.2rem; }
   .naast { display: block; }

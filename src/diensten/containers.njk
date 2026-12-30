@@ -21,7 +21,7 @@ intro: Voor het afval van je klus en voor tijdelijke opslag.
     <div>
       <p class="groot-prijs">{{ prijzen.afvalcontainer | euroKort }}<span>excl. btw, inclusief transport</span><small>{{ prijzen.afvalcontainer | inclBtw | euro }} incl. btw</small></p>
       <a href="/aanvragen/?artikel=Afvalcontainer%20huren" class="knop">Afvalcontainer aanvragen</a>
-      <p class="klein">Afvalverwerking komt erbij en rekenen we af volgens de weegbon. De huurduur stemmen we vooraf af. Ook materiaal laten brengen? Dat transport is {{ prijzen.transport.enkel | euroKort }} excl. btw.</p>
+      <p class="klein">Afvalverwerking komt erbij en rekenen we af volgens de weegbon. De huurduur stemmen we vooraf af. Ook materiaal laten brengen? Dat transport is {{ prijzen.transport.enkel | euroKort }} excl. btw. <a href="/afvalcontainer-huren/">Bekijk een rekenvoorbeeld</a>.</p>
     </div>
   </div>
   <ul class="kaarten twee-kolom weetjes">
@@ -40,7 +40,7 @@ intro: Voor het afval van je klus en voor tijdelijke opslag.
         <div><dt>{{ t[0] }}</dt><dd>{{ t[1] | euroKort }}<small>{{ t[1] | inclBtw | euro }} incl. btw</small></dd></div>
         {% endfor %}
       </dl>
-      <p><strong>Vanaf 3 maanden brengen en ophalen we gratis</strong>, binnen 15 km van Horst. Huur je korter, dan kost brengen en ophalen samen {{ prijzen.opslag.transport | euroKort }} excl. btw ({{ prijzen.opslag.transport | inclBtw | euro }} incl. btw). Verder dan 15 km is op aanvraag.</p>
+      <p><strong>Vanaf 3 maanden brengen en ophalen we gratis</strong>, binnen 15 km van Horst. Huur je korter, dan kost brengen en ophalen samen {{ prijzen.opslag.transport | euroKort }} excl. btw ({{ prijzen.opslag.transport | inclBtw | euro }} incl. btw). Verder dan 15 km is op aanvraag. <a href="/opslagcontainer-huren/">Meer over de opslagcontainer</a>.</p>
       <a href="/aanvragen/?artikel=20ft%20opslagcontainer%20huren" class="knop">Opslagcontainer aanvragen</a>
     </div>
   </div>

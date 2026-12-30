@@ -1,0 +1,60 @@
+---
+layout: basis.njk
+pagination:
+  data: landingen
+  size: 1
+  alias: p
+  addAllPagesToCollections: true
+permalink: "{{ p.url }}"
+eleventyComputed:
+  title: "{{ p.title }}"
+  description: "{{ p.description }}"
+---
+{% import "uitleg.njk" as u %}
+{% set app = site.whatsapp + "?text=" + (("Hallo Wyatt, ik heb een klus in " + p.naam + ". Ik heb nodig: ") if p.soort == "plaats" else ("Hallo Wyatt, ik heb een vraag over " + (p.naam | lower) + ". Mijn plaats is: ")) | urlencode %}
+{% set ouder = { naam: "Werkgebied", url: "/werkgebied/" } if p.soort == "plaats" else { naam: "Diensten", url: "/diensten/" } %}
+<div class="wrap paginakop landkop">
+  <div>
+    <nav aria-label="Kruimelpad" class="kruimel"><a href="{{ ouder.url }}">{{ ouder.naam }}</a> <span aria-hidden="true">/</span> {{ p.naam }}</nav>
+    <h1>{{ p.kop }}</h1>
+    <p class="intro">{{ p.intro }}</p>
+    <div class="knoppen">
+      <a href="/aanvragen/{% if p.aanvraag %}?artikel={{ p.aanvraag | urlencode }}{% endif %}" class="knop">Prijs aanvragen</a>
+      <a href="{{ app }}" target="_blank" rel="noopener" class="knop groen">{{ u.whatsapp() }} App je vraag</a>
+    </div>
+    <p class="klein">Of bel <a href="tel:{{ site.tel }}">{{ site.phone }}</a>. Prijzen geldig t/m {{ prijzen.geldigTot }}.</p>
+  </div>
+  <img src="/assets/images/{{ p.beeld }}.webp" alt="{{ 'Grijze 20ft opslagcontainer' if p.beeld == 'opslagcontainer' else (p.naam if p.materiaal else 'Rode vrachtwagen van WK Grondstoffen & Transport') }}" width="800" height="440" fetchpriority="high" />
+</div>
+
+<div class="wrap vak-onder leestekst">
+  {% if p.soort == "plaats" %}
+  <h2>Wat we doen in {{ p.gemeente }}</h2>
+  <ul>
+    {% for q in landingen %}{% if q.soort == "product" %}<li><a href="{{ q.url }}">{{ q.naam }}</a></li>{% endif %}{% endfor %}
+  </ul>
+  {% endif %}
+  {% for d in p.delen %}
+  <h2>{{ d[0] }}</h2>
+  {{ d[1] | safe }}
+  {% endfor %}
+  {% if p.kernen %}
+  <h2>Hier komen we</h2>
+  <p>{{ p.kernen | join(", ") }}. Woon je net ergens anders? Vraag het even, <a href="/werkgebied/">we rijden in heel Noord-Limburg</a>.</p>
+  {% endif %}
+  <h2>Veelgestelde vragen</h2>
+  <div class="soorten">
+    {% for v in p.vragen %}<details><summary><span>{{ v[0] }}</span></summary><p>{{ v[1] }}</p></details>
+    {% endfor %}
+  </div>
+  {% if p.soort == "product" %}
+  <p>We leveren onder meer in {% for q in landingen %}{% if q.soort == "plaats" %}<a href="{{ q.url }}">{{ q.gemeente }}</a>{% if not loop.last %}, {% endif %}{% endif %}{% endfor %} en de rest van Noord-Limburg.</p>
+  {% endif %}
+</div>
+{% if p.ook.length %}
+<section class="wrap andere">
+  <h2>Ook handig</h2>
+  <ul class="drie">{% for s in p.ook %}{% for q in landingen %}{% if q.slug == s %}<li><a href="{{ q.url }}"><strong>{{ q.naam }}</strong><span>Prijs en voorbeeld</span></a></li>{% endif %}{% endfor %}{% endfor %}</ul>
+</section>
+{% endif %}
+<script type="application/ld+json">{{ p | landingSchema(site) | json | safe }}</script>

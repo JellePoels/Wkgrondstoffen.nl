@@ -40,6 +40,7 @@ description: "Zand, teelaarde, menggranulaat, afvoer en containerverhuur voor st
   <div>
     <h2>Even appen, dan regelen we het</h2>
     <p>Vertel wat je nodig hebt en waar. Je weet vooraf wat het kost, ook met het transport.</p>
+    <p>We rijden onder meer in {% for q in landingen %}{% if q.soort == "plaats" %}<a href="{{ q.url }}">{{ q.gemeente }}</a>{% if not loop.last %}, {% endif %}{% endif %}{% endfor %} en de rest van <a href="/werkgebied/">Noord-Limburg</a>.</p>
     <a href="{{ site.whatsapp }}" target="_blank" rel="noopener" class="knop groen">{{ u.whatsapp() }} App {{ site.phone }}</a>
   </div>
 </section>

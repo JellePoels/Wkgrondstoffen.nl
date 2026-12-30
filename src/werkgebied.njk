@@ -1,0 +1,16 @@
+---
+layout: basis.njk
+permalink: /werkgebied/
+title: "Werkgebied: heel Noord-Limburg | WK Grondstoffen & Transport"
+description: "Zand, grond, granulaat, afvoer en containers in Horst aan de Maas, Venray, Venlo, Peel en Maas en de rest van Noord-Limburg. Eén vast transporttarief."
+---
+<div class="wrap paginakop">
+  <h1>Waar we rijden</h1>
+  <p class="intro">We rijden in heel Noord-Limburg. Overal in die regio kost het transport {{ prijzen.transport.enkel | euro }} excl. btw per aanvraag, of {{ prijzen.transport.gecombineerd | euro }} als we brengen en ophalen combineren. Daarbuiten is transport op aanvraag.</p>
+</div>
+<section class="wrap andere">
+  <ul>{% for q in landingen %}{% if q.soort == "plaats" %}<li><a href="{{ q.url }}"><strong>{{ q.gemeente }}</strong><span>{{ q.kernen | join(", ") }}</span></a></li>{% endif %}{% endfor %}</ul>
+</section>
+<section class="wrap vak-onder">
+  <p>Staat je plaats er niet bij? <a class="link" href="{{ site.whatsapp }}" target="_blank" rel="noopener">App even waar je klus is</a>, dan kijken we wat kan.</p>
+</section>

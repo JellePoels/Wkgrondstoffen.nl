@@ -23,7 +23,7 @@ bun run build
 3. **Geen onbevestigde feiten.** Alles op de site komt van de oude site. Nieuwe
    aannames (reviews, aantallen, garanties, openingstijden) eerst navragen.
 4. **JavaScript alleen voor de calculator:** `rekenen.js`, `kuub.js`,
-   `aanvraag.js`. Menu en uitklappers zijn native `<details>`.
+   `aanvraag.js` en `klaar.js` (de pagina na de aanvraag). Menu en uitklappers zijn native `<details>`.
 5. **Geen beelden van andere websites.** Alleen CC0-materiaal of foto's
    van Wyatt zelf, met bron in `CREDITS.md`. Grote foto's
    minstens twee keer zo breed als ze getoond worden, anders zijn ze wazig.
@@ -34,5 +34,10 @@ bun run build
    Knoppen zijn `#df0808` met witte tekst.
 8. Het formulier verstuurt niets naar een server; het opent WhatsApp. Komt er
    ooit een mailformulier, regel dan eerst spambeveiliging.
+
+9. **Vindbare pagina's** (per product en per gemeente) staan in
+   `src/_data/landingen.js`. Elke pagina heeft eigen tekst en een eigen
+   rekenvoorbeeld; nooit een plaatspagina kopiëren met een andere plaatsnaam.
+10. `marketing/` is alleen voor onszelf en komt niet op de site.
 
 Toon: je/jij, kort, praktisch, zoals Wyatt zelf schrijft.

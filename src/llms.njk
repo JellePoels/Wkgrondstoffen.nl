@@ -1,0 +1,22 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{ site.name | safe }}
+
+> Bedrijf van {{ site.eigenaar }} uit {{ site.plaats }} (gemeente Horst aan de Maas). Bezorgt zand, grond en granulaat, voert grond, puin en afval af en verhuurt afval- en opslagcontainers in Noord-Limburg.
+
+Contact: {{ site.phone }} (telefoon en WhatsApp), {{ site.email }}. KvK {{ site.kvk }}.
+
+## Prijzen (excl. btw, geldig t/m {{ prijzen.geldigTot }})
+
+{% for m in prijzen.materialen %}- {{ m.naam }}: {{ m.prijs | euro }} per ton, zonder bezorging
+{% endfor %}- Transport in Noord-Limburg: {{ prijzen.transport.enkel | euro }} per aanvraag, brengen en ophalen samen {{ prijzen.transport.gecombineerd | euro }}
+- Afvalcontainer 12, 26 of 40 m³: {{ prijzen.afvalcontainer | euro }} inclusief transport, verwerking per ton komt erbij
+- Opslagcontainer 20ft: {{ prijzen.opslag.week | euro }} per week, {{ prijzen.opslag.maand | euro }} per maand, {{ prijzen.opslag.kwartaal | euro }} per kwartaal
+
+## Pagina's
+
+{% for q in landingen %}- [{{ q.kop | safe }}]({{ site.url }}{{ q.url }}): {{ q.description | safe }}
+{% endfor %}- [Alle tarieven voor afvoer]({{ site.url }}/diensten/afvoer/)
+- [Prijs aanvragen]({{ site.url }}/aanvragen/)

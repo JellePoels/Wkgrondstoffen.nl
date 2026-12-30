@@ -16,6 +16,7 @@ intro: Geef door wat weg moet. We stemmen de materiaalsoort, hoeveelheid en bere
   <section class="groep" id="{{ g.id }}">
     <h2>{{ g.titel }}</h2>
     <p>{{ g.uitleg }}</p>
+    {% if g.id == "grond" %}<p><a href="/grond-afvoeren/" class="link">Zo werkt grond afvoeren</a></p>{% elif g.id == "puin" %}<p><a href="/puin-afvoeren/" class="link">Zo werkt puin afvoeren</a></p>{% endif %}
     <div class="soorten">
       {% for s in g.soorten %}{% if not s.elders %}
       <details>

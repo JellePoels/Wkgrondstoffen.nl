@@ -175,7 +175,11 @@
   $("gebied").addEventListener("change", teken);
   form.addEventListener("submit", (e) => {
     e.preventDefault();
-    window.open(`${whatsapp}?text=${encodeURIComponent(bericht())}`, "_blank", "noopener,noreferrer");
+    const link = `${whatsapp}?text=${encodeURIComponent(bericht())}`;
+    window.open(link, "_blank", "noopener,noreferrer");
+    // Alleen in dit tabblad, voor de knop "nog eens openen" op de volgende pagina.
+    try { sessionStorage.setItem("wk-aanvraag", link); } catch { /* mag ontbreken */ }
+    location.assign("/aanvraag-klaar/");
   });
 
   const nu = new Date();
