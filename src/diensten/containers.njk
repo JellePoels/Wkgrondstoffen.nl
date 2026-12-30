@@ -1,7 +1,7 @@
 ---
 layout: dienst.njk
 title: "Afvalcontainer of opslagcontainer huren | WK Grondstoffen & Transport"
-description: "Afvalcontainer van 12, 26 of 40 m³ huren inclusief transport, of een 20ft opslagcontainer per week, maand of kwartaal. Voor klussen in Noord-Limburg."
+description: "Afvalcontainer van 12, 26 of 40 m³ huren inclusief transport, of een opslagcontainer van 10ft of 20ft. Voor klussen in Noord-Limburg."
 kruimel: Containerverhuur
 kop: Container nodig? Regelen we.
 intro: Voor het afval van je klus en voor tijdelijke opslag.
@@ -33,18 +33,22 @@ intro: Voor het afval van je klus en voor tijdelijke opslag.
   <div class="twee opslag">
     <div class="fotos">
       <img src="/assets/images/opslagcontainer.webp" alt="Grijze 20ft opslagcontainer" width="800" height="440" loading="lazy" />
-      <figure><img src="/assets/images/opslagcontainer-voorkant.webp" alt="Donkergrijze opslagcontainer met dubbele deuren op een oprit" width="1086" height="934" loading="lazy" /><figcaption class="klein">Dit is een korte container. De 20ft is ongeveer twee keer zo lang.</figcaption></figure>
+      <figure><img src="/assets/images/opslagcontainer-voorkant.webp" alt="Donkergrijze 10ft opslagcontainer met dubbele deuren op een oprit" width="1086" height="934" loading="lazy" /><figcaption class="klein">De 10ft container, ongeveer 3 meter lang.</figcaption></figure>
     </div>
     <div>
-      <h2>Opslagcontainer 20ft</h2>
-      <p>Even extra ruimte nodig voor je gereedschap, materialen of spullen tijdens een verbouwing? De container is ongeveer 6 meter lang.</p>
+      <h2>Opslagcontainer 10ft of 20ft</h2>
+      <p>Even extra ruimte nodig voor je gereedschap, materialen of spullen tijdens een verbouwing? De 20ft is ongeveer 6 meter lang, de 10ft ongeveer 3 meter.</p>
+      <h3>Prijs 20ft</h3>
       <dl class="tarieven">
         {% for t in [["Per week", prijzen.opslag.week], ["Per maand", prijzen.opslag.maand], ["Per kwartaal", prijzen.opslag.kwartaal]] %}
         <div><dt>{{ t[0] }}</dt><dd>{{ t[1] | euroKort }}<small>{{ t[1] | inclBtw | euro }} incl. btw</small></dd></div>
         {% endfor %}
       </dl>
       <p><strong>Vanaf 3 maanden brengen en ophalen we gratis</strong>, binnen 15 km van Horst. Huur je korter, dan kost brengen en ophalen samen {{ prijzen.opslag.transport | euroKort }} excl. btw ({{ prijzen.opslag.transport | inclBtw | euro }} incl. btw). Verder dan 15 km is op aanvraag. <a href="/opslagcontainer-huren/">Meer over de opslagcontainer</a>.</p>
-      <a href="/aanvragen/?artikel=20ft%20opslagcontainer%20huren" class="knop">Opslagcontainer aanvragen</a>
+      <a href="/aanvragen/?artikel=20ft%20opslagcontainer%20huren" class="knop">20ft aanvragen</a>
+      <h3 class="tweede">Prijs 10ft</h3>
+      <p>Op aanvraag. Geef door waar de container moet komen en hoelang je hem nodig hebt.</p>
+      <a href="/aanvragen/?artikel=10ft%20opslagcontainer%20huren" class="knop rand">10ft aanvragen</a>
     </div>
   </div>
 </section>

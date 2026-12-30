@@ -65,7 +65,7 @@ scripts: [rekenen.js, aanvraag.js]
         <option value="">Kies aanvoer, afvoer of verhuur</option>
         <optgroup label="Aanvoer">{% for m in prijzen.materialen %}<option>{{ m.naam }}</option>{% endfor %}</optgroup>
         <optgroup label="Afvoer">{% for g in prijzen.afval %}<option>{{ g.naam }}</option>{% endfor %}</optgroup>
-        <optgroup label="Verhuur"><option>Afvalcontainer huren</option><option>20ft opslagcontainer huren</option></optgroup>
+        <optgroup label="Verhuur"><option>Afvalcontainer huren</option><option>20ft opslagcontainer huren</option><option>10ft opslagcontainer huren</option></optgroup>
         <option>Andere dienst</option>
       </select>
     </label>

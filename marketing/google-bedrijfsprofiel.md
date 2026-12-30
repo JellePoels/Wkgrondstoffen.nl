@@ -20,7 +20,7 @@ Transportbedrijf
 ```
 **Beschrijving** (max. 750 tekens)
 ```
-WK Grondstoffen & Transport is het bedrijf van Wyatt Klok uit Swolgen. We bezorgen straatzand, vulzand, teelaarde, menggranulaat en asfaltgranulaat in heel Noord-Limburg. We halen ook grond, puin en ander afval op en verhuren afvalcontainers van 12, 26 en 40 m³ en 20ft opslagcontainers. Voor stratenmakers, hoveniers en iedereen die zelf aan de slag gaat, ook voor kleine klussen. Op de website zie je de prijzen en reken je uit hoeveel je nodig hebt. Je hebt direct contact met Wyatt via telefoon of WhatsApp.
+WK Grondstoffen & Transport is het bedrijf van Wyatt Klok uit Swolgen. We bezorgen straatzand, vulzand, teelaarde, menggranulaat en asfaltgranulaat in heel Noord-Limburg. We halen ook grond, puin en ander afval op en verhuren afvalcontainers van 12, 26 en 40 m³ en opslagcontainers van 10ft en 20ft. Voor stratenmakers, hoveniers en iedereen die zelf aan de slag gaat, ook voor kleine klussen. Op de website zie je de prijzen en reken je uit hoeveel je nodig hebt. Je hebt direct contact met Wyatt via telefoon of WhatsApp.
 ```
 **Telefoon**
 ```
@@ -60,7 +60,7 @@ Naam, tekst en link. Prijzen staan op de pagina achter de link (excl. btw). Vul 
 | Grond afvoeren | Uitgegraven grond laten ophalen. | https://www.wkgrondstoffen.nl/grond-afvoeren/ |
 | Puin afvoeren | Tegels, stenen en beton laten ophalen. | https://www.wkgrondstoffen.nl/puin-afvoeren/ |
 | Afvalcontainer huren | 12, 26 of 40 m³, inclusief transport. | https://www.wkgrondstoffen.nl/afvalcontainer-huren/ |
-| Opslagcontainer huren | 20ft, per week, maand of kwartaal. | https://www.wkgrondstoffen.nl/opslagcontainer-huren/ |
+| Opslagcontainer huren | 10ft of 20ft, voor korte of lange tijd. | https://www.wkgrondstoffen.nl/opslagcontainer-huren/ |
 
 **Foto's:** alleen eigen foto's van de vrachtwagens en klussen. Liefst elke maand een paar nieuwe.
 

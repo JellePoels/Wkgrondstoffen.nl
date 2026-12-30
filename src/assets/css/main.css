@@ -150,6 +150,7 @@ main { flex: 1; }
 .groot-prijs span, .groot-prijs small { display: block; font-size: 1.05rem; line-height: 1.5; letter-spacing: 0; }
 .groot-prijs small { font-weight: 400; color: var(--grijs); }
 .opslag { align-items: center; }
+.opslag .tweede { margin-top: 2rem; }
 .opslag img { border-radius: 10px; }
 .fotos { display: grid; gap: 1.25rem; }
 figure { margin: 0; }

@@ -20,6 +20,8 @@ alle teksten, prijzen en rekenregels zijn daarvan overgenomen op 30-12-2026.
 
 - [ ] **Nieuwe prijzen.** Wyatt geeft ze nog door. Tot dan staan de oude prijzen
       op de site, zonder einddatum. Aanpassen in `src/_data/prijzen.js`.
+- [ ] **Prijs 10ft opslagcontainer.** Wordt verhuurd (Jelle, 30-12-2026), prijs en
+      transportregels nog niet bekend. Nu "op aanvraag".
 - [ ] **Mengpuin.** De oude site noemt "Mengpuin" (€7,50) én "Gemengd schoon
       puin" (€6,00 tot €20,00). Navragen wat het verschil is.
 - [ ] **Materiaalfoto's.** Nu CC0-voorbeelden, zie `CREDITS.md`.
