@@ -18,15 +18,10 @@ alle teksten, prijzen en rekenregels zijn daarvan overgenomen op 30-12-2026.
       en `geldigTot` aanpassen in `src/_data/prijzen.js`.
 - [ ] **Mengpuin.** De oude site noemt "Mengpuin" (€7,50) én "Gemengd schoon
       puin" (€6,00 tot €20,00). Navragen wat het verschil is.
-- [ ] **Foto's.** De vrachtwagens staan erop; een foto van een container mist nog. De
-      materiaalfoto's zijn nu CC0-voorbeelden, zie `CREDITS.md`.
-- [ ] **Algemene voorwaarden.** Zelf opgesteld (`src/_data/voorwaarden.js`), geen
-      juridische controle gehad. Wyatt moet akkoord geven, vooral op: betalen
-      binnen 14 dagen, kosteloos annuleren tot 24 uur vooraf, aansprakelijkheid
-      en wie de vergunning regelt. Zakelijk altijd meesturen met de offerte;
-      alleen op de site zetten is vaak niet genoeg.
-- [ ] **Privacyverklaring.** Beschrijft de site zoals gebouwd. Wyatt moet
-      bevestigen dat zijn administratie en bewaartermijnen zo lopen.
+- [ ] **Materiaalfoto's.** Nu CC0-voorbeelden, zie `CREDITS.md`.
+- [x] **Algemene voorwaarden en privacyverklaring.** Akkoord van Wyatt, doorgegeven
+      door Jelle op 30-12-2026. Geen juridische controle gehad. Voorwaarden zakelijk
+      altijd meesturen met de offerte; alleen op de site zetten is vaak niet genoeg.
 
 ## Cloudflare Pages
 
@@ -44,3 +39,17 @@ Er zijn geen omgevingsvariabelen nodig.
 Vóór het omzetten van het domein: leg alle bestaande DNS-records vast, vooral
 e-mail (MX, SPF, DKIM, DMARC). Het mailadres loopt via `wklok.nl`, een ander
 domein, dus controleer ook of daar niets aan verandert.
+
+### Domein (TransIP), stand vóór livegang op 30-12-2026
+
+| Naam | Type | Waarde | |
+|---|---|---|---|
+| `@` | A | `162.159.143.30` en `172.66.3.26` | oude site |
+| `www` | CNAME | `custom-domains.chatgpt.site.` | oude site |
+| `_cf-custom-hostname.www` | TXT | `787ff7fc-e0f6-4b0b-a614-e542bebf1935` | oude site |
+| `@` | TXT | `google-site-verification=LE1aMoklCmmpF0zFi8LdMIoo9_yaiJJbScJIMRf95ZM` | laten staan |
+| `_dmarc`, `transip-*._domainkey` | | | laten staan |
+
+Er is geen MX op dit domein. Mail loopt via `wklok.nl` (Microsoft 365): daar
+nooit aan komen. DNSSEC staat aan; wissel nameservers dus niet zonder die eerst
+uit te zetten.
