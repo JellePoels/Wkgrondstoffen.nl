@@ -4,34 +4,56 @@ title: "Zand, grond en containers in Noord-Limburg | WK Grondstoffen & Transport
 description: "Zand, teelaarde, menggranulaat, afvoer en containerverhuur voor stratenmakers, hoveniers en doe-het-zelvers in Noord-Limburg. Vraag je prijs inclusief transport aan."
 ---
 <section class="hero">
-  <div class="wrap">
-    <div>
-      <p class="boven">Voor stratenmakers, hoveniers en doe-het-zelvers</p>
-      <h1>Zand nodig?<br />Puin weg?<br /><em>Container erbij?</em></h1>
-      <p>Bij WK Grondstoffen &amp; Transport kun je terecht voor zand, grond, granulaat en containers. In Noord-Limburg en omgeving.</p>
-      <div class="knoppen">
-        <a href="/aanvragen/" class="knop">Geef je klus door</a>
-        <a href="/diensten/" class="knop rand">Bekijk het aanbod</a>
-      </div>
+  <h1>Zand nodig?<br />Puin weg?<br /><em>Container erbij?</em></h1>
+  <picture>
+    <source media="(max-width: 48rem)" srcset="/assets/images/nacht-smal.webp" width="840" height="930" />
+    <img src="/assets/images/nacht-breed.webp" alt="De rode Volvo-kiepwagen van WK, 's nachts met alle lampen aan" width="1600" height="940" fetchpriority="high" />
+  </picture>
+  <div class="hero-tekst">
+    <p>Voor stratenmakers, hoveniers en doe-het-zelvers in Noord-Limburg en omgeving.</p>
+    <div class="knoppen">
+      <a href="/aanvragen/" class="knop">Geef je klus door</a>
+      <a href="/diensten/" class="knop rand">Bekijk het aanbod</a>
     </div>
   </div>
-  <img src="/assets/images/volvo-graafmachine-1312.webp" srcset="/assets/images/volvo-graafmachine-800.webp 800w, /assets/images/volvo-graafmachine-1312.webp 1312w" sizes="(max-width: 48rem) 100vw, 50vw" alt="Rode Volvo-kiepwagen naast een graafmachine op een bult grond" width="1312" height="1309" fetchpriority="high" />
 </section>
 
-<section class="wrap vak">
-  <h2>Dit doen we</h2>
-  {% include "dienstkaarten.njk" %}
+{# De grond onder de weg: elk materiaal is een laag, met prijs uit prijzen.js. #}
+<section class="grond" aria-labelledby="aanvoer">
+  <div class="wrap grond-kop">
+    <h2 id="aanvoer">Wij brengen wat er onder jouw klus ligt.</h2>
+    <p>Prijzen per ton excl. btw, exclusief bezorging. <a href="/diensten/aanvoer/#kuub-berekenen" class="link">Reken uit hoeveel je nodig hebt</a></p>
+  </div>
+  <ul class="lagen">
+    {% for m in prijzen.materialen %}
+    <li>
+      <a href="/diensten/aanvoer/#{{ m.id }}">
+        <img src="/assets/images/laag-{{ m.id }}.webp" alt="" width="1600" height="400" loading="lazy" />
+        <span class="wrap"><strong>{{ m.naam }}</strong><span class="kort">{{ m.kort }}</span><b>{{ m.prijs | euro }}</b></span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
 </section>
 
-<img class="band" src="/assets/images/volvo-bos-1600.webp" srcset="/assets/images/volvo-bos-800.webp 800w, /assets/images/volvo-bos-1600.webp 1600w" sizes="100vw" alt="Rode Volvo-kiepwagen op een bosweg in de herfst" width="1600" height="760" loading="lazy" />
+<section class="ruim">
+  <a href="/diensten/afvoer/" class="ruim-afvoer">
+    <img src="/assets/images/scania-graafmachine-1024.webp" alt="Een graafmachine laadt een rode Scania-kiepwagen" width="1024" height="748" loading="lazy" />
+    <span><strong>Afvoer</strong>Grond, puin en afval. Wij nemen mee wat weg moet, met vooraf duidelijke tarieven.</span>
+  </a>
+  <a href="/diensten/containers/" class="ruim-container">
+    <span class="maat" aria-hidden="true">12<br />26<br />40<i>m³</i></span>
+    <span><strong>Containers</strong>12, 26 of 40 m³ voor afval, of 20ft voor opslag.</span>
+  </a>
+</section>
 
-<section class="zand">
-  <div class="wrap vak twee">
-    <div>
-      <h2>Even appen.<br />Dan regelen we het.</h2>
-      <p>Een paar kuub voor je tuin of materiaal voor een complete oprit? Geef maar door. Wij brengen wat je nodig hebt en nemen mee wat weg moet.</p>
-      <p><a href="/over-ons/" class="link">Meer over WK</a></p>
-    </div>
+<section class="bellen">
+  <img src="/assets/images/volvo-graafmachine-1312.webp" srcset="/assets/images/volvo-graafmachine-800.webp 800w, /assets/images/volvo-graafmachine-1312.webp 1312w" sizes="(max-width: 48rem) 100vw, 50vw" alt="Rode Volvo-kiepwagen naast een graafmachine op een bult grond" width="1312" height="1309" loading="lazy" />
+  <div>
+    <h2>Even appen.<br />Dan regelen we het.</h2>
+    <a class="nummer" href="{{ site.whatsapp }}" target="_blank" rel="noopener" aria-label="Stuur een appje naar {{ site.phone }}">{{ site.phone }}</a>
+    <p>Een paar kuub voor je tuin of materiaal voor een complete oprit? Geef maar door. Wij brengen wat je nodig hebt en nemen mee wat weg moet.</p>
     {% include "stappen.njk" %}
+    <p><a href="/over-ons/" class="link">Meer over WK</a></p>
   </div>
 </section>

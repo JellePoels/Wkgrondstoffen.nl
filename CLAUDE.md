@@ -26,7 +26,9 @@ bun run build
    `aanvraag.js`. Menu en uitklappers zijn native `<details>`.
 5. **Geen beelden van andere websites.** Alleen CC0-materiaal of foto's
    van Wyatt zelf, met bron in `CREDITS.md`.
-6. **Rustig houden.** Eén boodschap per blok, uitleg achter een uitklapper of op
+6. **Eigen gezicht, wel rustig.** Homepage: nachtfoto, grondlagen met prijzen,
+   containerwand. Schuine Barlow-koppen, rechte hoeken, geen standaard
+   kaartenrijen met ronde hoeken. Eén boodschap per blok, uitleg achter een uitklapper of op
    de dienstpagina, niet op de homepage.
 7. **Felrood `#ff1a1a` is geen kleur voor kleine tekst** (3,9:1 op wit).
    Knoppen zijn `#df0808` met witte tekst.

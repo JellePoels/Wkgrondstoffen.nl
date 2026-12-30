@@ -26,3 +26,10 @@ Niet gebruikt: de foto met een trailer van een ander transportbedrijf.
 
 Logo, icoon en `container.svg`
 zijn nagetekend in de huisstijl.
+
+De `laag-*.webp` op de homepage zijn bredere uitsneden van dezelfde opnames.
+
+## Lettertypes
+
+Barlow en Barlow Condensed, SIL Open Font License 1.1, zelf gehost in
+`src/assets/fonts/`.

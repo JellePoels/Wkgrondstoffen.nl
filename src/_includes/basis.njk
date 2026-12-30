@@ -14,9 +14,10 @@
     <meta property="og:url" content="{{ page.url | absoluteUrl(site.url) }}" />
     <meta property="og:image" content="{{ '/assets/images/og.jpg' | absoluteUrl(site.url) }}" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#ffffff" />
+    <meta name="theme-color" content="#050506" />
     <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/assets/images/icoon.png" />
+    <link rel="preload" href="/assets/fonts/barlow-condensed-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/assets/css/main.css" />
     <script type="application/ld+json">{{ {
       "@context": "https://schema.org",
@@ -36,7 +37,7 @@
     <a href="#inhoud" class="overslaan">Naar de inhoud</a>
     <header class="kop">
       <div class="wrap">
-        <a href="/" class="logo" aria-label="{{ site.name }}, naar de homepage"><img src="/assets/images/logo.svg" alt="" width="195" height="42" /></a>
+        <a href="/" class="logo" aria-label="{{ site.name }}, naar de homepage"><img src="/assets/images/logo-licht.svg" alt="" width="195" height="42" /></a>
         {% macro menu(site, page) %}
         <ul>
           {% for item in site.nav %}
