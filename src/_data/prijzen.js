@@ -3,7 +3,7 @@
  * lezen dit bestand; een prijs wijzigen doe je dus alleen hier.
  */
 export default {
-  geldigTot: "31 december 2026",
+  geldigTot: "31 december 2027",
 
   materialen: [
     { naam: "Straatzand", id: "straatzand", prijs: 1500, dichtheid: 1.5, kort: "Voor het zandbed onder je terras, oprit of tuinpad." },

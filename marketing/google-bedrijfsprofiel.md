@@ -48,7 +48,7 @@ Peel en Maas
 
 ## Producten en diensten
 
-Naam, tekst en link. Prijzen pas invullen als de prijzen voor 2027 er zijn.
+Naam, tekst en link. Prijzen staan op de pagina achter de link (excl. btw, geldig t/m 31 december 2027).
 
 | Naam | Omschrijving | Link |
 |---|---|---|
