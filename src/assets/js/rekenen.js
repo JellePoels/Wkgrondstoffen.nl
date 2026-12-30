@@ -4,7 +4,7 @@
  */
 globalThis.WK = (() => {
   const CONTAINER = "Afvalcontainer huren";
-  const OPSLAG = "20ft opslagcontainer huren";
+  const OPSLAG = { "20ft opslagcontainer huren": "ft20", "10ft opslagcontainer huren": "ft10" };
 
   const metBtw = (net) => {
     const vat = Math.round(net * 0.21);

@@ -9,6 +9,8 @@ export default {
   whatsapp: "https://wa.me/31681915363",
   email: "info@wklok.nl",
 
+  opslagpartner: { naam: "Opslagvoorthuis.nl", url: "https://www.opslagvoorthuis.nl/" },
+
   eigenaar: "Wyatt Klok",
   straat: "Vinkenlaan 23",
   postcode: "5866 AH",

@@ -15,8 +15,9 @@ Contact: {{ site.phone }} (telefoon en WhatsApp), {{ site.email }}. KvK {{ site.
 {% for m in prijzen.materialen %}- {{ m.naam }}: {{ m.prijs | euro }} per ton, zonder bezorging
 {% endfor %}- Transport in Noord-Limburg: {{ prijzen.transport.enkel | euro }} per aanvraag, brengen en ophalen samen {{ prijzen.transport.gecombineerd | euro }}
 - Afvalcontainer 12, 26 of 40 m³: {{ prijzen.afvalcontainer | euro }} inclusief transport, verwerking per ton komt erbij
-- Opslagcontainer 20ft: {{ prijzen.opslag.week | euro }} per week, {{ prijzen.opslag.maand | euro }} per maand, {{ prijzen.opslag.kwartaal | euro }} per kwartaal
-- Opslagcontainer 10ft: prijs op aanvraag
+- Opslagcontainer 20ft: {{ prijzen.opslag.ft20.week | euro }} per week, {{ prijzen.opslag.ft20.vier | euro }} per 4 weken, {{ prijzen.opslag.ft20.kwartaal | euro }} per kwartaal
+- Opslagcontainer 10ft: {{ prijzen.opslag.ft10.week | euro }} per week, {{ prijzen.opslag.ft10.vier | euro }} per 4 weken, {{ prijzen.opslag.ft10.kwartaal | euro }} per kwartaal
+- Opslagcontainers zijn een samenwerking met {{ site.opslagpartner.naam }} ({{ site.opslagpartner.url }})
 
 ## Pagina's
 

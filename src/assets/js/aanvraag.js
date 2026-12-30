@@ -43,7 +43,8 @@
   function regelTekst(r) {
     if (!r.artikel) return "";
     if (r.keuze?.type === "container") return `${euro(r.prijs.net)} excl. btw per container, inclusief transport. Afvalverwerking komt erbij, volgens weegbon. Vermeld de huurduur bij de opmerking.`;
-    if (r.artikel === WK.OPSLAG) return `Huur: ${euro(prijzen.opslag.week)} per week, ${euro(prijzen.opslag.maand)} per maand of ${euro(prijzen.opslag.kwartaal)} per kwartaal, excl. btw. Vul je huurduur in bij de opmerking.`;
+    const huur = prijzen.opslag[WK.OPSLAG[r.artikel]];
+    if (huur) return `Huur: ${euro(huur.week)} per week, ${euro(huur.vier)} per 4 weken of ${euro(huur.kwartaal)} per kwartaal, excl. btw. Vul je huurduur in bij de opmerking.`;
     if (!r.keuze) return "Prijs op aanvraag.";
     if (!r.prijs) return `${euro(r.keuze.prijs)} per ton excl. btw.`;
     const ton = r.keuze.type === "afval" ? (r.eenheid === "ton" ? r.aantal : r.gewicht) : r.eenheid === "m3" ? r.aantal * r.keuze.dichtheid : null;

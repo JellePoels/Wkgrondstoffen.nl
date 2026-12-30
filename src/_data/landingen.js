@@ -4,6 +4,7 @@
  * prijs. Rekenvoorbeelden worden uitgerekend, zodat ze altijd kloppen.
  */
 import prijzen from "./prijzen.js";
+import site from "./site.js";
 
 const euro = (c) => "€" + (c / 100).toLocaleString("nl-NL", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const incl = (c) => c + Math.round(c * 0.21);
@@ -14,7 +15,10 @@ const { enkel, gecombineerd } = prijzen.transport;
 
 const perTon = (id) => `${euro(mat(id).prijs)} per ton excl. btw (${euro(incl(mat(id).prijs))} incl. btw)`;
 const RIT = `${euro(enkel)} excl. btw (${euro(incl(enkel))} incl. btw)`;
+const { ft20, ft10, transport: opslagRit, gratisBinnen } = prijzen.opslag;
 const SAMEN = `${euro(gecombineerd)} excl. btw (${euro(incl(gecombineerd))} incl. btw)`;
+
+const huurlijst = (c) => `<dl class="tarieven">${[["Per week", c.week], ["Per 4 weken", c.vier], ["Per kwartaal", c.kwartaal]].map(([n, p]) => `<div><dt>${n}</dt><dd>${euro(p)}<small>${euro(incl(p))} incl. btw</small></dd></div>`).join("")}</dl>`;
 
 /** Tabel met regels [omschrijving, centen excl. btw] en een totaal. */
 const som = (regels) => {
@@ -199,20 +203,22 @@ const producten = [
   {
     slug: "opslagcontainer-huren", naam: "Opslagcontainer huren", beeld: "opslagcontainer", aanvraag: "20ft opslagcontainer huren",
     title: "Opslagcontainer huren, 10ft of 20ft, in Noord-Limburg | WK",
-    description: `Opslagcontainer van 10ft of 20ft huren. De 20ft kost ${euro(prijzen.opslag.maand)} per maand excl. btw. Vanaf 3 maanden gratis brengen en ophalen binnen 15 km van Horst.`,
+    description: `Opslagcontainer huren: 10ft voor ${euro(ft10.vier)} of 20ft voor ${euro(ft20.vier)} per 4 weken excl. btw. Vanaf 3 maanden gratis transport binnen ${gratisBinnen}.`,
     kop: "Opslagcontainer huren",
-    intro: `Bij ons huur je een opslagcontainer van 10ft (ongeveer 3 meter) of 20ft (ongeveer 6 meter). De 20ft kost ${euro(prijzen.opslag.week)} per week, ${euro(prijzen.opslag.maand)} per maand of ${euro(prijzen.opslag.kwartaal)} per kwartaal, excl. btw. De prijs van de 10ft is op aanvraag. Handig bij een verbouwing, verhuizing of op de bouw.`,
+    intro: `Bij ons huur je een opslagcontainer van 10ft (ongeveer 3 meter) of 20ft (ongeveer 6 meter). De 10ft kost ${euro(ft10.week)} per week en de 20ft ${euro(ft20.week)}, excl. btw. Hoe langer je huurt, hoe voordeliger. Handig bij een verbouwing, verhuizing of op de bouw.`,
     delen: [
-      ["Wat kost een 20ft opslagcontainer?", `<dl class="tarieven">${[["Per week", "week"], ["Per maand", "maand"], ["Per kwartaal", "kwartaal"], ["Brengen en ophalen, bij korter dan 3 maanden", "transport"]].map(([n, k]) => `<div><dt>${n}</dt><dd>${euro(prijzen.opslag[k])}<small>${euro(incl(prijzen.opslag[k]))} incl. btw</small></dd></div>`).join("")}</dl><p>Huur je 3 maanden of langer? Dan brengen en halen we de container gratis, binnen 15 km van Horst. Verder weg is op aanvraag.</p>`],
-      ["Of liever een 10ft?", `<p>De 10ft is ongeveer half zo lang als de 20ft. Handig als je minder ruimte op je oprit hebt of minder spullen kwijt moet. De prijs is op aanvraag. <a href="/aanvragen/?artikel=10ft%20opslagcontainer%20huren">Vraag een 10ft container aan</a>.</p>`],
-      ["Voorbeeld: één maand een 20ft tijdens een verbouwing", som([["Huur, 1 maand", prijzen.opslag.maand], ["Brengen en ophalen binnen 15 km van Horst", prijzen.opslag.transport]]) + `<p>Duurt je klus langer? Een heel kwartaal kost ${euro(prijzen.opslag.kwartaal)} excl. btw, en dan is het transport binnen 15 km van Horst gratis.</p>`],
+      ["Wat kost een 20ft opslagcontainer?", huurlijst(ft20)],
+      ["Wat kost een 10ft opslagcontainer?", `${huurlijst(ft10)}<p>De 10ft is ongeveer half zo lang als de 20ft. Handig als je minder ruimte op je oprit hebt of minder spullen kwijt moet. <a href="/aanvragen/?artikel=10ft%20opslagcontainer%20huren">Vraag een 10ft container aan</a>.</p>`],
+      ["Brengen en ophalen", `<p>Huur je 3 maanden of langer? Dan brengen en halen we de container gratis, binnen ${gratisBinnen}. Huur je korter, dan kost het samen ${euro(opslagRit)} excl. btw (${euro(incl(opslagRit))} incl. btw). Verder weg is op aanvraag.</p>`],
+      ["Voorbeeld: 4 weken een 20ft tijdens een verbouwing", som([["Huur, 4 weken", ft20.vier], [`Brengen en ophalen binnen ${gratisBinnen}`, opslagRit]]) + `<p>Duurt je klus langer? Een heel kwartaal kost ${euro(ft20.kwartaal)} excl. btw, en dan is het transport binnen ${gratisBinnen} gratis.</p>`],
       ["Waar kan de container staan?", `<figure class="tekstfoto"><img src="/assets/images/opslagcontainer-voorkant.webp" alt="Donkergrijze 10ft opslagcontainer met dubbele deuren op een oprit" width="1086" height="934" loading="lazy" /><figcaption class="klein">De 10ft container, ongeveer 3 meter lang.</figcaption></figure><p>Het liefst op een vlakke, stevige plek op je eigen terrein. We moeten er met de vrachtwagen bij kunnen. Stuur een foto van de plek, dan kijken we vooraf mee. Moet hij op straat staan? Check dan bij je gemeente wat er mag.</p>`],
       ["Waar gebruiken mensen hem voor?", "<p>Voor meubels tijdens een verbouwing, voor gereedschap en materiaal op de bouw, of als extra ruimte bij een verhuizing. Zoek je juist een container voor afval? Kijk dan bij <a href=\"/afvalcontainer-huren/\">afvalcontainer huren</a>.</p>"],
+      ["Samen met Opslagvoorthuis.nl", `<p>Opslagcontainers doen we samen met <a href="${site.opslagpartner.url}" target="_blank" rel="noopener">${site.opslagpartner.naam}</a>. Daar lees je meer over maten, plaatsing en een slot of verlichting erbij.</p>`],
     ],
     vragen: [
       ["Hoe lang is een 10ft en een 20ft container?", "Een 10ft container is ongeveer 3 meter lang, een 20ft ongeveer 6 meter."],
-      ["Kan ik een container voor één week huren?", `Ja, dat kan. Een week een 20ft kost ${euro(prijzen.opslag.week)} excl. btw. Brengen en ophalen kost samen ${euro(prijzen.opslag.transport)} excl. btw.`],
-      ["Wanneer is het transport gratis?", "Bij de 20ft: als je 3 maanden of langer huurt en de plek binnen 15 km van Horst ligt."],
+      ["Kan ik een container voor één week huren?", `Ja, dat kan. Een 10ft kost ${euro(ft10.week)} per week en een 20ft ${euro(ft20.week)}, excl. btw. Brengen en ophalen kost samen ${euro(opslagRit)} excl. btw binnen ${gratisBinnen}.`],
+      ["Wanneer is het transport gratis?", `Als je 3 maanden of langer huurt en de plek binnen ${gratisBinnen} ligt.`],
       ["Kan ik de huur verlengen?", "Laat het op tijd weten, dan spreken we het samen af."],
     ],
     ook: ["afvalcontainer-huren", "puin-afvoeren", "straatzand"],
@@ -228,7 +234,7 @@ const plaatsen = [
     intro: `WK is het bedrijf van Wyatt Klok uit Swolgen, in de gemeente Horst aan de Maas. We bezorgen er zand, grond en granulaat, halen puin en grond op en verhuren containers. Transport kost ${RIT} per aanvraag.`,
     kernen: ["America", "Broekhuizen", "Broekhuizenvorst", "Evertsoord", "Griendtsveen", "Grubbenvorst", "Hegelsom", "Horst", "Kronenberg", "Lottum", "Meerlo", "Melderslo", "Meterik", "Sevenum", "Swolgen", "Tienray"],
     delen: [
-      ["Opslagcontainer in Horst", `<p>Voor de <a href="/opslagcontainer-huren/">20ft opslagcontainer</a> geldt een voordeel dicht bij huis. Huur je 3 maanden of langer, dan brengen en halen we hem gratis binnen 15 km van Horst. Een kwartaal kost ${euro(prijzen.opslag.kwartaal)} excl. btw.</p>`],
+      ["Opslagcontainer in Horst", `<p>Een <a href="/opslagcontainer-huren/">opslagcontainer van 10ft of 20ft</a> kun je hier ook huren. Huur je 3 maanden of langer, dan brengen en halen we hem gratis binnen ${gratisBinnen}. Een kwartaal kost ${euro(ft10.kwartaal)} voor de 10ft en ${euro(ft20.kwartaal)} voor de 20ft, excl. btw.</p>`],
       ["Voorbeeld: tuin aanvullen met teelaarde", levering("teelaarde", 6, 5, 15)],
       ["Direct contact met Wyatt", "<p>Je belt of appt met Wyatt zelf. Vertel wat je nodig hebt en waar het moet komen. Een foto van de plek helpt om te zien of we er goed bij kunnen.</p>"],
     ],

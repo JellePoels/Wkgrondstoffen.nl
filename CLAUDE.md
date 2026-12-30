@@ -38,6 +38,9 @@ bun run build
 9. **Vindbare pagina's** (per product en per gemeente) staan in
    `src/_data/landingen.js`. Elke pagina heeft eigen tekst en een eigen
    rekenvoorbeeld; nooit een plaatspagina kopiëren met een andere plaatsnaam.
-10. `marketing/` is alleen voor onszelf en komt niet op de site.
+10. **Opslagcontainers:** samenwerking met Opslagvoorthuis.nl (Jelle, 30-12-2026).
+   Prijzen en voorwaarden zijn gelijk aan die site, en we linken ernaar. Dat is
+   de enige uitzondering op "los van andere sites"; verder delen we niets.
+11. `marketing/` is alleen voor onszelf en komt niet op de site.
 
 Toon: je/jij, kort, praktisch, zoals Wyatt zelf schrijft.

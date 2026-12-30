@@ -82,5 +82,12 @@ export default {
     { id: "overig", naam: "Overige afvalsoort — in overleg", maten: ["In overleg"] },
   ],
 
-  opslag: { week: 7500, maand: 17500, kwartaal: 42500, transport: 15000 },
+  // Zelfde tarieven en voorwaarden als op opslagvoorthuis.nl (samenwerking).
+  // Wijzigt het daar, dan ook hier. `vier` is per 4 weken.
+  opslag: {
+    ft20: { week: 7500, vier: 17500, kwartaal: 42500 },
+    ft10: { week: 7000, vier: 16500, kwartaal: 40000 },
+    transport: 15000, // brengen en ophalen samen, korter dan 3 maanden
+    gratisBinnen: "15 km van Meerlo",
+  },
 };

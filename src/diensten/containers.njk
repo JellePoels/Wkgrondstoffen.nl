@@ -38,17 +38,17 @@ intro: Voor het afval van je klus en voor tijdelijke opslag.
     <div>
       <h2>Opslagcontainer 10ft of 20ft</h2>
       <p>Even extra ruimte nodig voor je gereedschap, materialen of spullen tijdens een verbouwing? De 20ft is ongeveer 6 meter lang, de 10ft ongeveer 3 meter.</p>
-      <h3>Prijs 20ft</h3>
+      {% for c in [["20ft", prijzen.opslag.ft20], ["10ft", prijzen.opslag.ft10]] %}
+      <h3 class="tweede">Prijs {{ c[0] }}</h3>
       <dl class="tarieven">
-        {% for t in [["Per week", prijzen.opslag.week], ["Per maand", prijzen.opslag.maand], ["Per kwartaal", prijzen.opslag.kwartaal]] %}
+        {% for t in [["Per week", c[1].week], ["Per 4 weken", c[1].vier], ["Per kwartaal", c[1].kwartaal]] %}
         <div><dt>{{ t[0] }}</dt><dd>{{ t[1] | euroKort }}<small>{{ t[1] | inclBtw | euro }} incl. btw</small></dd></div>
         {% endfor %}
       </dl>
-      <p><strong>Vanaf 3 maanden brengen en ophalen we gratis</strong>, binnen 15 km van Horst. Huur je korter, dan kost brengen en ophalen samen {{ prijzen.opslag.transport | euroKort }} excl. btw ({{ prijzen.opslag.transport | inclBtw | euro }} incl. btw). Verder dan 15 km is op aanvraag. <a href="/opslagcontainer-huren/">Meer over de opslagcontainer</a>.</p>
-      <a href="/aanvragen/?artikel=20ft%20opslagcontainer%20huren" class="knop">20ft aanvragen</a>
-      <h3 class="tweede">Prijs 10ft</h3>
-      <p>Op aanvraag. Geef door waar de container moet komen en hoelang je hem nodig hebt.</p>
-      <a href="/aanvragen/?artikel=10ft%20opslagcontainer%20huren" class="knop rand">10ft aanvragen</a>
+      <a href="/aanvragen/?artikel={{ c[0] }}%20opslagcontainer%20huren" class="knop">{{ c[0] }} aanvragen</a>
+      {% endfor %}
+      <p class="tweede"><strong>Vanaf 3 maanden brengen en ophalen we gratis</strong>, binnen {{ prijzen.opslag.gratisBinnen }}. Huur je korter, dan kost brengen en ophalen samen {{ prijzen.opslag.transport | euroKort }} excl. btw ({{ prijzen.opslag.transport | inclBtw | euro }} incl. btw). Verder weg is op aanvraag. <a href="/opslagcontainer-huren/">Meer over de opslagcontainer</a>.</p>
+      <p>Opslagcontainers doen we samen met <a class="link" href="{{ site.opslagpartner.url }}" target="_blank" rel="noopener">{{ site.opslagpartner.naam }}</a>. Daar lees je ook alles over maten, plaatsing en een slot erbij.</p>
     </div>
   </div>
 </section>
