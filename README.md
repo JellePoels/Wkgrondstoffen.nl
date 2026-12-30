@@ -47,6 +47,15 @@ Vóór het omzetten van het domein: leg alle bestaande DNS-records vast, vooral
 e-mail (MX, SPF, DKIM, DMARC). Het mailadres loopt via `wklok.nl`, een ander
 domein, dus controleer ook of daar niets aan verandert.
 
+### Domein, stand sinds de livegang op 30-12-2026
+
+- De domeinnaam staat bij TransIP, de nameservers bij Cloudflare
+  (`gerardo` en `harmony.ns.cloudflare.com`). DNS wijzig je dus in Cloudflare.
+- `@` en `www` zijn allebei een custom domain van Pages-project `wkgrondstoffen-nl`.
+- Hoofdadres is **www**. Zonder www hoort met een 301-regel in Cloudflare door te
+  sturen naar www (Rules > Redirect Rules).
+- DNSSEC staat uit.
+
 ### Domein (TransIP), stand vóór livegang op 30-12-2026
 
 | Naam | Type | Waarde | |
@@ -58,5 +67,5 @@ domein, dus controleer ook of daar niets aan verandert.
 | `_dmarc`, `transip-*._domainkey` | | | laten staan |
 
 Er is geen MX op dit domein. Mail loopt via `wklok.nl` (Microsoft 365): daar
-nooit aan komen. DNSSEC staat aan; wissel nameservers dus niet zonder die eerst
+nooit aan komen. DNSSEC stond toen aan; wissel nameservers dus niet zonder die eerst
 uit te zetten.
