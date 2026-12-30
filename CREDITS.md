@@ -22,7 +22,8 @@ Adressen: `https://ambientcg.com/view?id=Ground080` en
 
 Aangeleverd door Jelle namens Wyatt op 30-12-2026, bijgesneden en met
 Real-ESRGAN (lokaal) verscherpt, omdat WhatsApp ze had verkleind.
-Kleine letters op de wagens kunnen daardoor iets afwijken. Originelen staan in `bronbestanden/`: `volvo-*` en `scania-*`.
+Kleine letters op de wagens kunnen daardoor iets afwijken.
+Uit de hoofdfoto is een windmolen achter de tekst weggehaald. Originelen staan in `bronbestanden/`: `volvo-*` en `scania-*`.
 Niet gebruikt: de foto met een trailer van een ander transportbedrijf.
 
 Logo, icoon en `container.svg`
