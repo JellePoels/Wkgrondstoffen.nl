@@ -1,6 +1,12 @@
 # Google Bedrijfsprofiel: plakteksten
 
-Kijk eerst of er al een profiel bestaat: https://business.google.com
+**Er bestaat al een profiel** (gevonden 30-12-2026), herkend aan het nummer 06 81915363:
+- Naam nu: "WK Transport, Verhuur, Grondstoffenhandel & Opslagcontainers"
+- Adres nu: Zwanenweg 16, 5865 AT Tienray (op de site staat Vinkenlaan 23, Swolgen)
+- Google toont "Dit bedrijf claimen", dus het lijkt nog van niemand te zijn
+- Bekijken: https://www.google.com/maps/search/?api=1&query=WK&query_place_id=ChIJw7VRADhCx0cR9o-SuiqytD4
+
+Maak dus **geen tweede profiel** aan, maar claim dit: https://business.google.com/create?fp=4518432222747987958&hl=nl
 Zet **geen** zoekwoorden in de bedrijfsnaam; dat mag niet van Google.
 
 **Bedrijfsnaam**
@@ -68,5 +74,5 @@ Naam, tekst en link. Prijzen staan op de pagina achter de link (excl. btw). Vul 
 
 Stuur dit na een klus. Beloof nooit iets terug voor een review.
 ```
-Hoi [naam], bedankt voor je opdracht! Wil je een korte review achterlaten op Google? Daar help je ons echt mee. Schrijf gewoon hoe je het vond: [link uit het bedrijfsprofiel]. Groeten, Wyatt
+Hoi [naam], bedankt voor je opdracht! Wil je een korte review achterlaten op Google? Daar help je ons echt mee. Schrijf gewoon hoe je het vond: https://search.google.com/local/writereview?placeid=ChIJw7VRADhCx0cR9o-SuiqytD4. Groeten, Wyatt
 ```
