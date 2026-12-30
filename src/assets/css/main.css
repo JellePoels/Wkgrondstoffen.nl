@@ -181,6 +181,7 @@ figcaption { margin-top: 0.5rem; }
 .tabel table { width: 100%; border-collapse: collapse; }
 .tabel th, .tabel td { padding: 0.7rem 1rem; border-bottom: 1px solid var(--lijn); text-align: left; white-space: nowrap; }
 .tabel tr:last-child > * { border-bottom: 0; }
+.tabel.tekst th, .tabel.tekst td { white-space: normal; vertical-align: top; }
 .tabel small { display: block; color: var(--grijs); }
 .andere { padding-bottom: 4rem; }
 .andere h2 { font-size: 1.5rem; margin-bottom: 1rem; }

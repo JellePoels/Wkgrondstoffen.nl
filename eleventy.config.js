@@ -19,7 +19,8 @@ export default function (cfg) {
   cfg.addFilter("landingSchema", (p, site) => {
     const bedrijf = { "@id": `${site.url}/#bedrijf` };
     const plaats = p.soort === "plaats";
-    const ouder = plaats ? ["Werkgebied", "/werkgebied/"] : ["Diensten", "/diensten/"];
+    const gids = p.soort === "gids";
+    const ouder = plaats ? ["Werkgebied", "/werkgebied/"] : gids ? ["Uitleg", "/uitleg/"] : ["Diensten", "/diensten/"];
     const kruimels = [["Home", "/"], ouder, [p.naam, p.url]];
     const graaf = [
       { "@type": "BreadcrumbList", itemListElement: kruimels.map(([name, u], i) => ({ "@type": "ListItem", position: i + 1, name, item: site.url + u })) },
@@ -32,6 +33,7 @@ export default function (cfg) {
         priceSpecification: { "@type": "UnitPriceSpecification", price: (p.prijs / 100).toFixed(2), priceCurrency: "EUR", unitText: "ton", valueAddedTaxIncluded: false },
       },
     });
+    else if (gids) graaf.push({ "@type": "Article", headline: p.kop, description: p.description, image: `${site.url}/assets/images/${p.beeld}.webp`, author: bedrijf, publisher: bedrijf, mainEntityOfPage: site.url + p.url });
     else graaf.push({ "@type": "Service", name: p.kop, description: p.description, provider: bedrijf, areaServed: plaats ? `Gemeente ${p.gemeente}` : "Noord-Limburg" });
     return { "@context": "https://schema.org", "@graph": graaf };
   });

@@ -12,6 +12,9 @@ Bron: suggesties van Google (wat mensen echt intypen) en zoekresultaten.
 | asfaltgranulaat kopen, prijs, oprit | `/asfaltgranulaat/` |
 | grond afvoeren kosten, per m3, particulier | `/grond-afvoeren/` |
 | puin afvoeren kosten, per ton | `/puin-afvoeren/` |
+| dakleer afvoeren (kosten), bitumen dakbedekking afvoeren | `/dakleer-afvoeren/` |
+| hoeveel zand onder tegels / oprit / kunstgras / terras | `/uitleg/hoeveel-zand-onder-tegels/` |
+| hoeveel weegt een kuub zand / grond, hoeveel ton is een kuub | `/uitleg/hoeveel-weegt-een-kuub/` |
 | afvalcontainer / puincontainer huren, limburg | `/afvalcontainer-huren/` |
 | opslagcontainer huren, prijs, voor thuis, particulier | `/opslagcontainer-huren/` |
 | container huren venlo (+ prijzen, blerick) | `/werkgebied/venlo/` |
@@ -31,6 +34,4 @@ Het voordeel van WK: echt lokaal, vaste prijzen op de site en doorgerekende voor
 
 ## Kansen voor later
 
-- "hoeveel zand onder tegels / oprit / kunstgras" en "hoeveel weegt een kuub zand": goede uitlegpagina.
-- "dakleer afvoeren kosten": eigen pagina als Wyatt dat vaker wil doen.
 - "puin storten venlo/venray": alleen als klanten zelf mogen komen brengen. Navragen.

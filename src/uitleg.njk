@@ -1,0 +1,15 @@
+---
+layout: basis.njk
+permalink: /uitleg/
+title: "Uitleg over zand, grond en granulaat | WK Grondstoffen & Transport"
+description: "Hoeveel zand heb je nodig onder tegels en hoeveel weegt een kuub? Korte uitleg met tabellen en voorbeelden, zodat je de goede hoeveelheid bestelt."
+---
+<div class="wrap paginakop">
+  <h1>Uitleg en tips</h1>
+  <p class="intro">Korte antwoorden, zodat je weet hoeveel je nodig hebt voordat je bestelt.</p>
+</div>
+<section class="wrap andere">
+  <ul>{% for q in landingen %}{% if q.soort == "gids" %}<li><a href="{{ q.url }}"><strong>{{ q.kop }}</strong><span>{{ q.description }}</span></a></li>{% endif %}{% endfor %}
+    <li><a href="/diensten/aanvoer/#kuub-berekenen"><strong>Zelf uitrekenen</strong><span>Vul de maten in en zie meteen hoeveel kuub je nodig hebt.</span></a></li>
+  </ul>
+</section>

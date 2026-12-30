@@ -11,8 +11,9 @@ eleventyComputed:
   description: "{{ p.description }}"
 ---
 {% import "uitleg.njk" as u %}
-{% set app = site.whatsapp + "?text=" + (("Hallo Wyatt, ik heb een klus in " + p.naam + ". Ik heb nodig: ") if p.soort == "plaats" else ("Hallo Wyatt, ik heb een vraag over " + (p.naam | lower) + ". Mijn plaats is: ")) | urlencode %}
-{% set ouder = { naam: "Werkgebied", url: "/werkgebied/" } if p.soort == "plaats" else { naam: "Diensten", url: "/diensten/" } %}
+{% set app = site.whatsapp + "?text=" + (("Hallo Wyatt, ik heb een klus in " + p.naam + ". Ik heb nodig: ") if p.soort == "plaats" else ("Hallo Wyatt, ik heb een vraag over " + (p.over or (p.naam | lower)) + ". Mijn plaats is: ")) | urlencode %}
+{% set ouder = { naam: "Diensten", url: "/diensten/" } %}
+{% if p.soort == "plaats" %}{% set ouder = { naam: "Werkgebied", url: "/werkgebied/" } %}{% elif p.soort == "gids" %}{% set ouder = { naam: "Uitleg", url: "/uitleg/" } %}{% endif %}
 <div class="wrap paginakop landkop">
   <div>
     <nav aria-label="Kruimelpad" class="kruimel"><a href="{{ ouder.url }}">{{ ouder.naam }}</a> <span aria-hidden="true">/</span> {{ p.naam }}</nav>
@@ -22,9 +23,9 @@ eleventyComputed:
       <a href="/aanvragen/{% if p.aanvraag %}?artikel={{ p.aanvraag | urlencode }}{% endif %}" class="knop">Prijs aanvragen</a>
       <a href="{{ app }}" target="_blank" rel="noopener" class="knop groen">{{ u.whatsapp() }} App je vraag</a>
     </div>
-    <p class="klein">Of bel <a href="tel:{{ site.tel }}">{{ site.phone }}</a>. {{ prijzen.voorbehoud }}</p>
+    <p class="klein">Of bel <a href="tel:{{ site.tel }}">{{ site.phone }}</a>. {% if p.soort != "gids" %}{{ prijzen.voorbehoud }}{% endif %}</p>
   </div>
-  <img src="/assets/images/{{ p.beeld }}.webp" alt="{{ 'Grijze 20ft opslagcontainer' if p.beeld == 'opslagcontainer' else (p.naam if p.materiaal else 'Rode vrachtwagen van WK Grondstoffen & Transport') }}" width="800" height="440" fetchpriority="high" />
+  <img src="/assets/images/{{ p.beeld }}.webp" alt="{{ p.alt }}" width="800" height="440" fetchpriority="high" />
 </div>
 
 <div class="wrap vak-onder leestekst">

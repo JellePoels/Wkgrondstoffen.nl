@@ -7,7 +7,8 @@ alle teksten, prijzen en rekenregels zijn daarvan overgenomen op 30-12-2026.
 |---|---|
 | Home | `/` |
 | Diensten | `/diensten/`, `/diensten/aanvoer/`, `/diensten/afvoer/`, `/diensten/containers/` |
-| Per product | `/straatzand/`, `/menggranulaat/`, `/teelaarde/`, `/vulzand/`, `/asfaltgranulaat/`, `/grond-afvoeren/`, `/puin-afvoeren/`, `/afvalcontainer-huren/`, `/opslagcontainer-huren/` |
+| Per product | `/straatzand/`, `/menggranulaat/`, `/teelaarde/`, `/vulzand/`, `/asfaltgranulaat/`, `/grond-afvoeren/`, `/puin-afvoeren/`, `/dakleer-afvoeren/`, `/afvalcontainer-huren/`, `/opslagcontainer-huren/` |
+| Uitleg | `/uitleg/` en daaronder hoeveel zand onder tegels, hoeveel weegt een kuub |
 | Per gemeente | `/werkgebied/` en daaronder Horst aan de Maas, Venray, Venlo, Peel en Maas |
 | Na de aanvraag (noindex) | `/aanvraag-klaar/` |
 | Voor AI-assistenten | `/llms.txt` |

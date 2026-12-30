@@ -52,7 +52,7 @@ const producten = [
     intro: `Straatzand is het zand voor de vlakke laag direct onder je tegels of klinkers. Bij ons kost het ${perTon("straatzand")}. Bezorgen in Noord-Limburg kost ${RIT} per aanvraag.`,
     delen: [
       ["Waar gebruik je straatzand voor?", "<p>Je gebruikt straatzand onder een terras, tuinpad of oprit. Je verdeelt het zand, verdicht het en trekt het vlak. Daarna leg je de tegels of klinkers erop.</p><p>Moet het terrein eerst omhoog, of moet je een gat vullen? Dan is <a href=\"/vulzand/\">vulzand</a> vaak een logischere en goedkopere keuze. Wordt er op gereden, zoals op een oprit, dan ligt onder het zand meestal een funderingslaag van <a href=\"/menggranulaat/\">menggranulaat</a>.</p>"],
-      ["Hoeveel straatzand heb ik nodig?", `<p>Reken lengte keer breedte keer laagdikte. In deze tabel zie je het voor een paar maten.</p>${tabel("straatzand", [5, 10, 15])}<p>Hoe dik de laag moet zijn, hangt af van je ondergrond en van wat erop komt. Geef je klus door, dan denken we mee.</p>`],
+      ["Hoeveel straatzand heb ik nodig?", `<p>Reken lengte keer breedte keer laagdikte. In deze tabel zie je het voor een paar maten.</p>${tabel("straatzand", [5, 10, 15])}<p>Hoe dik de laag moet zijn, hangt af van je ondergrond en van wat erop komt. <a href="/uitleg/hoeveel-zand-onder-tegels/">Bekijk welke laag past bij een terras, oprit of kunstgras</a>.</p>`],
       ["Voorbeeld: zand voor een terras", levering("straatzand", 5, 4, 5)],
     ],
     vragen: [
@@ -71,7 +71,7 @@ const producten = [
     delen: [
       ["Wat is menggranulaat?", "<p>Het is een mengsel van gebroken beton en metselwerk. Veel mensen noemen het gewoon gebroken puin. Door de mix van fijne en grove stukjes wordt het na het verdichten een stevige laag.</p><p>Je gebruikt het als fundering onder een oprit, erf, terras of pad. Daarop komt een laag <a href=\"/straatzand/\">straatzand</a> en dan de bestrating.</p>"],
       ["0/16,5 of 0/31,5?", "<p>Het getal is de korrelmaat in millimeters. In 0/31,5 zitten grovere stukken, tot ongeveer 31,5 mm. In 0/16,5 zijn de stukken kleiner, waardoor het makkelijker mooi vlak te maken is.</p><p>Twijfel je? Vertel wat je gaat maken en of er auto's of zware machines overheen rijden. Dan kijken we samen wat past.</p>"],
-      ["Hoeveel menggranulaat heb ik nodig?", `<p>Een kuub weegt ongeveer 1,8 ton. Dit is de hoeveelheid per oppervlak, zonder extra voor het verdichten.</p>${tabel("menggranulaat-0-31", [10, 20, 30])}`],
+      ["Hoeveel menggranulaat heb ik nodig?", `<p>Een kuub weegt ongeveer 1,8 ton. Dit is de hoeveelheid per oppervlak, zonder extra voor het verdichten.</p>${tabel("menggranulaat-0-31", [10, 20, 30])}<p><a href="/uitleg/hoeveel-weegt-een-kuub/">Bekijk ook wat andere materialen per kuub wegen</a>.</p>`],
       ["Voorbeeld: fundering voor een oprit", levering("menggranulaat-0-31", 10, 3, 20)],
     ],
     vragen: [
@@ -223,6 +223,85 @@ const producten = [
     ],
     ook: ["afvalcontainer-huren", "puin-afvoeren", "straatzand"],
   },
+  {
+    slug: "dakleer-afvoeren", naam: "Dakleer afvoeren", beeld: "volvo-bos-800", aanvraag: "Dakleer & rubber",
+    title: "Dakleer afvoeren: kosten per ton | WK Noord-Limburg",
+    description: `Dakleer of bitumen laten afvoeren in Noord-Limburg. Schoon dakleer kost ${euro(inname("Schoon dakleer"))} per ton excl. btw. Bekijk wat apart moet en een rekenvoorbeeld.`,
+    kop: "Dakleer laten afvoeren",
+    intro: `Schoon dakleer afvoeren kost ${euro(inname("Schoon dakleer"))} per ton excl. btw. Zit er hout of isolatie aan, dan is het ${euro(inname("Dakleer vervuild met hout e.d."))} per ton. Ophalen in Noord-Limburg kost ${RIT} per aanvraag.`,
+    delen: [
+      ["Wat is schoon dakleer?", "<p>Dat zijn losse banen of stukken bitumen dakbedekking, bijvoorbeeld van een plat dak, zonder andere materialen eraan. Zitten er hout, isolatie of grind aan vast? Meld dat vooraf. Dan geldt meestal het tarief voor vervuild dakleer.</p>"],
+      ["Wat kost dakleer afvoeren?", tarieven(["Schoon dakleer", "Dakleer vervuild met hout e.d."])],
+      ["Voorbeeld: dakleer van een plat dak", `<p>Stel, je hebt samen 500 kilo schoon dakleer. Dat is een halve ton.</p>${som([["Schoon dakleer, 0,5 ton", inname("Schoon dakleer") / 2], ["Ophalen in Noord-Limburg", enkel]])}<p class="klein">Het gewicht is een voorbeeld. We rekenen af op de weegbon.</p>`],
+      ["Let op bij een oud dak", "<p>In oude dakbedekking kan teer of asbest zitten. Dat mag niet bij gewoon dakleer. Twijfel je? Laat het eerst onderzoeken en haal het niet zelf los. Geef het ook aan ons door.</p>"],
+      ["Zo houd je de kosten laag", "<p>Houd dakleer apart van hout, isolatie en ander <a href=\"/diensten/afvoer/#bouwafval\">bouwafval</a>. Schoon dakleer is goedkoper dan vervuild. Dakleer is zwaar, dus een klein stapeltje weegt al snel veel. Een foto met een maat erbij helpt om het gewicht te schatten.</p>"],
+    ],
+    vragen: [
+      ["Kan ik dakleer in een container doen?", "Ja, na overleg. Geef door hoeveel het ongeveer is, dan bespreken we welke container past."],
+      ["Mag dakleer bij het puin?", "Nee. Houd dakleer apart van puin, anders is het puin niet meer schoon en geldt een ander tarief."],
+      ["Is bitumen hetzelfde als dakleer?", "Mensen gebruiken beide woorden voor de zwarte banen op een plat dak. Bitumen is het materiaal waar die banen van gemaakt zijn."],
+      ["Kan ik een klein beetje dakleer kwijt?", "Vraag bij een klein beetje ook na of de milieustraat van je gemeente het aanneemt. Heb je meer, dan halen wij het op."],
+    ],
+    ook: ["puin-afvoeren", "afvalcontainer-huren", "grond-afvoeren"],
+  },
+];
+
+/** Uitlegpagina's. Laagdiktes en gewichten zijn gangbare richtlijnen (30-12-2026
+    nagezocht in meerdere bronnen); gewichten van eigen materiaal uit prijzen.js. */
+const gewicht = (rijen) => `<div class="tabel"><table><thead><tr><th>Materiaal</th><th>1 kuub weegt ongeveer</th></tr></thead><tbody>${rijen.map(([n, g]) => `<tr><th>${n}</th><td>${g}</td></tr>`).join("")}</tbody></table></div>`;
+const kilo = (id) => `${getal(mat(id).dichtheid * 1000)} kilo`;
+const gidsen = [
+  {
+    slug: "hoeveel-zand-onder-tegels", naam: "Hoeveel zand onder tegels?", over: "hoeveel zand ik nodig heb", beeld: "straatzand",
+    title: "Hoeveel zand onder tegels, oprit of kunstgras? | WK",
+    description: "Onder tegels ligt meestal 3 tot 5 cm straatzand. Bekijk hoeveel zand je nodig hebt voor een terras, oprit of kunstgras, in kuub en in ton.",
+    kop: "Hoeveel zand heb je nodig onder tegels?",
+    intro: "Onder tegels of klinkers ligt meestal een vlakke laag straatzand van 3 tot 5 cm. Voor een terras van 20 m² met 5 cm zand heb je 1 kuub nodig, ongeveer 1,5 ton. Bij een oprit komt er onder het zand nog een stevige laag granulaat.",
+    delen: [
+      ["Welke laag past bij jouw klus?", `<div class="tabel tekst"><table><thead><tr><th>Klus</th><th>Zandlaag</th><th>Laag eronder</th></tr></thead><tbody>
+<tr><th>Terras of tuinpad</th><td>3 tot 5 cm</td><td>Vaak vulzand<small>of 10 tot 15 cm granulaat</small></td></tr>
+<tr><th>Oprit voor auto's</th><td>3 tot 5 cm</td><td>20 tot 25 cm granulaat</td></tr>
+<tr><th>Kunstgras</th><td>5 tot 10 cm</td><td>Hangt af van je grond</td></tr>
+</tbody></table></div><p>Dit zijn gangbare maten, geen advies voor jouw grond. Op klei, veen of andere slappe grond is vaak een dikkere opbouw nodig. Twijfel je, vraag het dan aan een stratenmaker of overleg met ons.</p>`],
+      ["Zo reken je het uit", "<p>Doe lengte keer breedte keer laagdikte, alles in meters. Een terras van 5 bij 4 meter met 5 cm zand is dus 5 × 4 × 0,05 = 1 kuub.</p><p>Zand zakt in als je het verdicht. Reken daarom iets extra. Liever niet zelf rekenen? <a href=\"/diensten/aanvoer/#kuub-berekenen\">Gebruik onze rekenhulp</a>.</p>"],
+      ["Hoeveel zand per oppervlak?", tabel("straatzand", [3, 5, 10])],
+      ["Wat kost dat?", levering("straatzand", 5, 4, 5)],
+      ["Hoeveel granulaat onder een oprit?", `<p>Voor een oprit reken je ook de laag onder het zand mee. Dit is de hoeveelheid <a href="/menggranulaat/">menggranulaat</a>.</p>${tabel("menggranulaat-0-31", [15, 20, 25])}`],
+      ["Hoeveel zand onder kunstgras?", "<p>Adviezen lopen uiteen, maar 5 tot 10 cm is gangbaar. Zakt water bij jou slecht weg, dan is een dikkere laag of drainage vaak nodig. Belangrijk is vooral dat het zand vlak en goed verdicht is, want elke kuil zie je later terug in het gras. Kijk ook wat de leverancier van je kunstgras adviseert.</p>"],
+    ],
+    vragen: [
+      ["Welk zand gebruik je onder tegels?", "Voor de vlakke laag direct onder de tegels gebruik je straatzand. Moet de grond eerst omhoog, dan gebruik je daaronder vulzand."],
+      ["Hoeveel kuub zand heb ik nodig voor 20 m²?", "Met een laag van 5 cm is dat 1 kuub. Met 10 cm is het 2 kuub."],
+      ["Kan ik tegels direct op zand leggen?", "Voor een terras of tuinpad op stevige grond kan dat vaak. Rijden er auto's overheen, dan is een laag granulaat eronder gangbaar."],
+      ["Moet ik extra zand bestellen?", "Ja, een beetje. Door het verdichten wordt de laag dunner. Geef je maten door, dan denken we mee over de hoeveelheid."],
+    ],
+    ook: ["straatzand", "menggranulaat", "vulzand"],
+  },
+  {
+    slug: "hoeveel-weegt-een-kuub", naam: "Hoeveel weegt een kuub?", over: "het gewicht van een kuub", beeld: "menggranulaat-0-31",
+    title: "Hoeveel weegt een kuub zand, grond of puin? | WK",
+    description: "Een kuub zand weegt ongeveer 1.500 kilo. Bekijk ook het gewicht van een kuub grond, granulaat, grind en beton, en reken kuub om naar ton.",
+    kop: "Hoeveel weegt een kuub zand, grond of puin?",
+    intro: "Een kuub los zand weegt ongeveer 1.500 kilo, dus 1,5 ton. Nat zand is zwaarder, tot zo'n 2.000 kilo. Teelaarde weegt ongeveer 1.600 kilo en menggranulaat ongeveer 1.800 kilo per kuub.",
+    delen: [
+      ["Gewicht per kuub", gewicht([
+        ["Straatzand", kilo("straatzand")], ["Vulzand", kilo("vulzand")], ["Nat zand", "1.750 tot 2.000 kilo"], ["Teelaarde", kilo("teelaarde")],
+        ["Menggranulaat", kilo("menggranulaat-0-31")], ["Asfaltgranulaat", kilo("asfaltgranulaat-0-31")], ["Grind", "1.500 tot 1.700 kilo"],
+        ["Los betonpuin", "1.600 tot 1.900 kilo"], ["Massief beton", "2.400 kilo"], ["Water", "1.000 kilo"]]) +
+        "<p>Voor zand, teelaarde en granulaat zijn dit de gewichten waar wij mee rekenen. De andere zijn gangbare gemiddelden. Het echte gewicht hangt af van vocht, korrel en hoe los het ligt. Andere leveranciers kunnen dus met iets andere getallen werken.</p>"],
+      ["Van kuub naar ton", "<p>Doe het aantal kuub keer het gewicht per kuub in ton. Heb je 3 kuub zand, dan is dat 3 × 1,5 = 4,5 ton.</p><p>Andersom kan ook. Deel het aantal ton door het gewicht per kuub. Met 3 ton zand heb je 3 : 1,5 = 2 kuub.</p>"],
+      ["Wat betekent dat voor de prijs?", `<p>Wij rekenen per ton, want een vrachtwagen wordt gewogen. Zo kun je de prijs per kuub schatten, zonder bezorging:</p><dl class="tarieven">${["straatzand", "vulzand", "teelaarde", "menggranulaat-0-31", "asfaltgranulaat-0-31"].map((id) => { const c = Math.round(mat(id).prijs * mat(id).dichtheid); return `<div><dt>${mat(id).naam}</dt><dd>${euro(c)}<small>${euro(incl(c))} incl. btw</small></dd></div>`; }).join("")}</dl><p class="klein">Per kuub, excl. btw. ${prijzen.voorbehoud}</p>`],
+      ["Past het op een aanhanger?", "<p>Kijk altijd op het kentekenbewijs hoeveel je aanhanger mag laden. Bij veel kleine aanhangers is dat maar een paar honderd kilo. Een halve kuub zand is al ongeveer 750 kilo. Laten bezorgen is dan vaak veiliger en scheelt je veel rijden.</p>"],
+    ],
+    vragen: [
+      ["Hoeveel weegt een halve kuub zand?", "Ongeveer 750 kilo."],
+      ["Hoeveel ton is een kuub menggranulaat?", "Wij rekenen met ongeveer 1,8 ton per kuub. Los en droog materiaal kan lichter zijn."],
+      ["Hoeveel kuub is een ton grond?", "Bij teelaarde van ongeveer 1,6 ton per kuub is een ton iets meer dan 0,6 kuub."],
+      ["Waarom is nat zand zwaarder?", "Tussen de zandkorrels zit ruimte. Als het regent, vult die ruimte zich met water, en dat weegt mee."],
+      ["Hoe weet ik wat ik precies betaal?", "We rekenen af op het gewicht van de weegbon. De som vooraf is een schatting."],
+    ],
+    ook: ["straatzand", "teelaarde", "puin-afvoeren"],
+  },
 ];
 
 const plaatsen = [
@@ -296,7 +375,11 @@ const plaatsen = [
   },
 ];
 
+/** Omschrijving van de foto bovenaan, voor wie hem niet kan zien. */
+const alt = { opslagcontainer: "Grijze 20ft opslagcontainer", straatzand: "Straatzand", vulzand: "Vulzand", teelaarde: "Teelaarde", "menggranulaat-0-31": "Menggranulaat", "asfaltgranulaat-0-31": "Asfaltgranulaat" };
+
 export default [
   ...producten.map((p) => ({ ...p, soort: "product", url: `/${p.slug}/`, prijs: p.materiaal ? mat(p.materiaal).prijs : null })),
   ...plaatsen.map((p) => ({ ...p, soort: "plaats", naam: p.gemeente, url: `/werkgebied/${p.slug}/`, ook: [] })),
-];
+  ...gidsen.map((p) => ({ ...p, soort: "gids", url: `/uitleg/${p.slug}/` })),
+].map((p) => ({ ...p, alt: alt[p.beeld] ?? "Rode vrachtwagen van WK Grondstoffen & Transport" }));

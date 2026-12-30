@@ -36,6 +36,7 @@ scripts: [rekenen.js, kuub.js]
       <h2>Hoeveel kuub heb ik nodig?</h2>
       <p>Vul de afmetingen van je oppervlak en de gewenste laagdikte in. Zet de uitkomst daarna direct in je aanvraag.</p>
       <p class="klein">Lengte × breedte × laagdikte = m³. Extra materiaal voor verdichting of verlies is niet meegerekend.</p>
+      <p><a href="/uitleg/hoeveel-zand-onder-tegels/" class="link">Hoe dik moet de laag zijn?</a></p>
     </div>
     <form id="kuub" class="formulier">
       <label>Materiaal<select name="materiaal">{% for m in prijzen.materialen %}<option>{{ m.naam }}</option>{% endfor %}</select></label>
