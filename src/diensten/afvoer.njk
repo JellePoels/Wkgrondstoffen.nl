@@ -11,7 +11,7 @@ intro: Geef door wat weg moet. We stemmen de materiaalsoort, hoeveelheid en bere
 ---
 {% import "uitleg.njk" as u %}
 <section class="wrap smalle vak-onder">
-  <p class="klein">Innameprijzen per ton excl. btw, geldig t/m {{ prijzen.geldigTot }}. Klik op een afvalsoort voor voorbeelden en wat je apart houdt.</p>
+  <p class="klein">Innameprijzen per ton excl. btw. {{ prijzen.voorbehoud }} Klik op een afvalsoort voor voorbeelden en wat je apart houdt.</p>
   {% for g in prijzen.afval %}
   <section class="groep" id="{{ g.id }}">
     <h2>{{ g.titel }}</h2>

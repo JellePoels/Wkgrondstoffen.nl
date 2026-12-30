@@ -33,7 +33,7 @@ const tabel = (id, diktes) => {
   const d = mat(id).dichtheid;
   return `<div class="tabel"><table><thead><tr><th>Oppervlak</th>${diktes.map((x) => `<th>${x} cm dik</th>`).join("")}</tr></thead><tbody>${[10, 20, 50, 100].map((m2) => `<tr><th>${m2} m²</th>${diktes.map((x) => `<td>${getal((m2 * x) / 100)} m³<small>± ${getal(((m2 * x) / 100) * d)} ton</small></td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
 };
-const tarieven = (namen) => `<dl class="tarieven">${namen.map((n) => `<div><dt>${n.replace("<", "&lt;").replace(">", "&gt;")}</dt><dd>${euro(inname(n))}<small>${euro(incl(inname(n)))} incl. btw</small></dd></div>`).join("")}</dl><p class="klein">Prijs per ton, exclusief transport. Geldig t/m ${prijzen.geldigTot}.</p>`;
+const tarieven = (namen) => `<dl class="tarieven">${namen.map((n) => `<div><dt>${n.replace("<", "&lt;").replace(">", "&gt;")}</dt><dd>${euro(inname(n))}<small>${euro(incl(inname(n)))} incl. btw</small></dd></div>`).join("")}</dl><p class="klein">Prijs per ton, exclusief transport. ${prijzen.voorbehoud}</p>`;
 
 const bezorgvraag = ["Wat kost bezorgen?", `Binnen Noord-Limburg kost bezorgen ${RIT} per aanvraag. Nemen we ook iets mee terug, zoals grond of puin, dan is het transport samen ${SAMEN}. Buiten Noord-Limburg is transport op aanvraag. Zijn er meerdere ritten nodig, dan spreken we de prijs vooraf af.`];
 const kuubvraag = (id) => ["Hoeveel weegt een kuub?", `Voor ${mat(id).naam.toLowerCase()} rekenen we met ongeveer ${getal(mat(id).dichtheid)} ton per kuub. Het echte gewicht verschilt, bijvoorbeeld door vocht. Daarom rekenen we af op de weegbon.`];

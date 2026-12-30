@@ -22,7 +22,7 @@ eleventyComputed:
       <a href="/aanvragen/{% if p.aanvraag %}?artikel={{ p.aanvraag | urlencode }}{% endif %}" class="knop">Prijs aanvragen</a>
       <a href="{{ app }}" target="_blank" rel="noopener" class="knop groen">{{ u.whatsapp() }} App je vraag</a>
     </div>
-    <p class="klein">Of bel <a href="tel:{{ site.tel }}">{{ site.phone }}</a>. Prijzen geldig t/m {{ prijzen.geldigTot }}.</p>
+    <p class="klein">Of bel <a href="tel:{{ site.tel }}">{{ site.phone }}</a>. {{ prijzen.voorbehoud }}</p>
   </div>
   <img src="/assets/images/{{ p.beeld }}.webp" alt="{{ 'Grijze 20ft opslagcontainer' if p.beeld == 'opslagcontainer' else (p.naam if p.materiaal else 'Rode vrachtwagen van WK Grondstoffen & Transport') }}" width="800" height="440" fetchpriority="high" />
 </div>

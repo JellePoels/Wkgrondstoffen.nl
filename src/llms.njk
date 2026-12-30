@@ -8,7 +8,9 @@ eleventyExcludeFromCollections: true
 
 Contact: {{ site.phone }} (telefoon en WhatsApp), {{ site.email }}. KvK {{ site.kvk }}.
 
-## Prijzen (excl. btw, geldig t/m {{ prijzen.geldigTot }})
+## Prijzen (excl. btw)
+
+{{ prijzen.voorbehoud }}
 
 {% for m in prijzen.materialen %}- {{ m.naam }}: {{ m.prijs | euro }} per ton, zonder bezorging
 {% endfor %}- Transport in Noord-Limburg: {{ prijzen.transport.enkel | euro }} per aanvraag, brengen en ophalen samen {{ prijzen.transport.gecombineerd | euro }}
