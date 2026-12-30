@@ -3,57 +3,43 @@ layout: basis.njk
 title: "Zand, grond en containers in Noord-Limburg | WK Grondstoffen & Transport"
 description: "Zand, teelaarde, menggranulaat, afvoer en containerverhuur voor stratenmakers, hoveniers en doe-het-zelvers in Noord-Limburg. Vraag je prijs inclusief transport aan."
 ---
+{% import "uitleg.njk" as u %}
 <section class="hero">
-  <h1>Zand nodig?<br />Puin weg?<br /><em>Container erbij?</em></h1>
   <picture>
-    <source media="(max-width: 48rem)" srcset="/assets/images/nacht-smal.webp" width="840" height="930" />
-    <img src="/assets/images/nacht-breed.webp" alt="De rode Volvo-kiepwagen van WK, 's nachts met alle lampen aan" width="1600" height="940" fetchpriority="high" />
+    <source media="(max-width: 48rem)" srcset="/assets/images/hero-smal.webp" width="1240" height="1150" />
+    <img src="/assets/images/hero-1600.webp" srcset="/assets/images/hero-1600.webp 1600w, /assets/images/hero-2880.webp 2880w" sizes="100vw" alt="Een kraan laadt grond in de rode Scania-kiepwagen van WK" width="2880" height="1500" fetchpriority="high" />
   </picture>
-  <div class="hero-tekst">
-    <p>Voor stratenmakers, hoveniers en doe-het-zelvers in Noord-Limburg en omgeving.</p>
-    <div class="knoppen">
-      <a href="/aanvragen/" class="knop">Geef je klus door</a>
-      <a href="/diensten/" class="knop rand">Bekijk het aanbod</a>
-    </div>
+  <div class="wrap">
+    <h1>Zand nodig?<br />Puin weg?<br />Container erbij?</h1>
+    <p>Wij brengen het, of halen het op. In heel Noord-Limburg en omgeving.</p>
+    <a href="/aanvragen/" class="knop">Prijs aanvragen</a>
   </div>
 </section>
 
-{# De grond onder de weg: elk materiaal is een laag, met prijs uit prijzen.js. #}
-<section class="grond" aria-labelledby="aanvoer">
-  <div class="wrap grond-kop">
-    <h2 id="aanvoer">Wij brengen wat er onder jouw klus ligt.</h2>
-    <p>Prijzen per ton excl. btw, exclusief bezorging. <a href="/diensten/aanvoer/#kuub-berekenen" class="link">Reken uit hoeveel je nodig hebt</a></p>
+<section class="wrap vak">
+  <h2>Dit doen we</h2>
+  {% include "dienstkaarten.njk" %}
+</section>
+
+{# De plaatjes sluiten op elkaar aan, als een boorkern door de grond. #}
+<section class="wrap vak-onder kern">
+  <div>
+    <h2>Materialen en prijzen</h2>
+    <p>Per ton, excl. btw en bezorging. Klik op een materiaal voor meer uitleg.</p>
+    <p><a href="/diensten/aanvoer/#kuub-berekenen" class="link">Reken uit hoeveel je nodig hebt</a></p>
   </div>
-  <ul class="lagen">
+  <ul>
     {% for m in prijzen.materialen %}
-    <li>
-      <a href="/diensten/aanvoer/#{{ m.id }}">
-        <img src="/assets/images/laag-{{ m.id }}.webp" alt="" width="1600" height="400" loading="lazy" />
-        <span class="wrap"><strong>{{ m.naam }}</strong><span class="kort">{{ m.kort }}</span><b>{{ m.prijs | euro }}</b></span>
-      </a>
-    </li>
+    <li><a href="/diensten/aanvoer/#{{ m.id }}"><img src="/assets/images/{{ m.id }}.webp" alt="" width="800" height="440" loading="lazy" /><span>{{ m.naam }}</span><b>{{ m.prijs | euro }}</b></a></li>
     {% endfor %}
   </ul>
 </section>
 
-<section class="ruim">
-  <a href="/diensten/afvoer/" class="ruim-afvoer">
-    <img src="/assets/images/scania-graafmachine-1024.webp" alt="Een graafmachine laadt een rode Scania-kiepwagen" width="1024" height="748" loading="lazy" />
-    <span><strong>Afvoer</strong>Grond, puin en afval. Wij nemen mee wat weg moet, met vooraf duidelijke tarieven.</span>
-  </a>
-  <a href="/diensten/containers/" class="ruim-container">
-    <span class="maat" aria-hidden="true">12<br />26<br />40<i>m³</i></span>
-    <span><strong>Containers</strong>12, 26 of 40 m³ voor afval, of 20ft voor opslag.</span>
-  </a>
-</section>
-
-<section class="bellen">
-  <img src="/assets/images/volvo-graafmachine-1312.webp" srcset="/assets/images/volvo-graafmachine-800.webp 800w, /assets/images/volvo-graafmachine-1312.webp 1312w" sizes="(max-width: 48rem) 100vw, 50vw" alt="Rode Volvo-kiepwagen naast een graafmachine op een bult grond" width="1312" height="1309" loading="lazy" />
+<section class="wrap vak-onder appen">
+  <img src="/assets/images/volvo-graafmachine-1400.webp" srcset="/assets/images/volvo-graafmachine-800.webp 800w, /assets/images/volvo-graafmachine-1400.webp 1400w" sizes="(max-width: 48rem) 100vw, 36rem" alt="Rode Volvo-kiepwagen naast een graafmachine" width="1400" height="1050" loading="lazy" />
   <div>
-    <h2>Even appen.<br />Dan regelen we het.</h2>
-    <a class="nummer" href="{{ site.whatsapp }}" target="_blank" rel="noopener" aria-label="Stuur een appje naar {{ site.phone }}">{{ site.phone }}</a>
-    <p>Een paar kuub voor je tuin of materiaal voor een complete oprit? Geef maar door. Wij brengen wat je nodig hebt en nemen mee wat weg moet.</p>
-    {% include "stappen.njk" %}
-    <p><a href="/over-ons/" class="link">Meer over WK</a></p>
+    <h2>Even appen, dan regelen we het</h2>
+    <p>Vertel wat je nodig hebt en waar. Je weet vooraf wat het kost, ook met het transport.</p>
+    <a href="{{ site.whatsapp }}" target="_blank" rel="noopener" class="knop groen">{{ u.whatsapp() }} App {{ site.phone }}</a>
   </div>
 </section>

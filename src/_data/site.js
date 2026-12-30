@@ -37,7 +37,7 @@ export default {
       naam: "Afvoer",
       kop: "Grond, puin en afval",
       tekst: "Wij nemen mee wat weg moet, met vooraf duidelijke tarieven.",
-      beeld: "/assets/images/scania-graafmachine-800.webp",
+      beeld: "/assets/images/volvo-bos-800.webp",
     },
     {
       url: "/diensten/containers/",

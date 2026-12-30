@@ -20,16 +20,15 @@ Adressen: `https://ambientcg.com/view?id=Ground080` en
 
 ## Foto's van WK
 
-Aangeleverd door Jelle namens Wyatt op 30-12-2026, alleen bijgesneden en
-verkleind. Originelen staan in `bronbestanden/`: `volvo-*` en `scania-*`.
+Aangeleverd door Jelle namens Wyatt op 30-12-2026, bijgesneden en met
+Real-ESRGAN (lokaal) verscherpt, omdat WhatsApp ze had verkleind.
+Kleine letters op de wagens kunnen daardoor iets afwijken. Originelen staan in `bronbestanden/`: `volvo-*` en `scania-*`.
 Niet gebruikt: de foto met een trailer van een ander transportbedrijf.
 
 Logo, icoon en `container.svg`
 zijn nagetekend in de huisstijl.
 
-De `laag-*.webp` op de homepage zijn bredere uitsneden van dezelfde opnames.
-
 ## Lettertypes
 
-Barlow en Barlow Condensed, SIL Open Font License 1.1, zelf gehost in
+Barlow, SIL Open Font License 1.1, zelf gehost in
 `src/assets/fonts/`.
