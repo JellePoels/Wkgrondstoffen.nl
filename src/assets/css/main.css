@@ -151,6 +151,11 @@ main { flex: 1; }
 .groot-prijs small { font-weight: 400; color: var(--grijs); }
 .opslag { align-items: center; }
 .opslag img { border-radius: 10px; }
+.fotos { display: grid; gap: 1.25rem; }
+figure { margin: 0; }
+figcaption { margin-top: 0.5rem; }
+.leestekst .tekstfoto { max-width: 32rem; margin: 1rem 0; }
+.tekstfoto img { border-radius: 10px; }
 .tarieven { margin: 1.2rem 0; }
 .tarieven div { display: flex; justify-content: space-between; gap: 1rem; padding: 0.8rem 0; border-bottom: 1px solid var(--lijn); }
 .tarieven dd { flex: none; font-weight: 700; font-size: 1.2rem; line-height: 1.35; text-align: right; }
