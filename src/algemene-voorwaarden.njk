@@ -1,0 +1,13 @@
+---
+layout: juridisch.njk
+title: "Algemene voorwaarden | WK Grondstoffen & Transport"
+description: "De voorwaarden voor levering van materialen, afvoer van afval en verhuur van containers door WK Grondstoffen & Transport."
+kop: Algemene voorwaarden
+intro: De afspraken die gelden als je materiaal bestelt, afval laat afvoeren of een container huurt.
+---
+{% for a in voorwaarden.artikelen %}
+<h2>{{ loop.index }}. {{ a.kop }}</h2>
+{% set nr = loop.index %}
+<ol class="leden">{% for l in a.leden %}<li><span>{{ nr }}.{{ loop.index }}</span>{{ l }}</li>{% endfor %}</ol>
+{% endfor %}
+<p class="klein">Versie van {{ voorwaarden.versie }}. Wil je de voorwaarden bewaren? Druk deze pagina af of sla hem op als pdf.</p>

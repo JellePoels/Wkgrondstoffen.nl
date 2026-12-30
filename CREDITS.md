@@ -1,0 +1,28 @@
+# Herkomst van de beelden
+
+Alle foto's hieronder zijn CC0 (publiek domein): vrij te gebruiken, ook
+commercieel, zonder naamsvermelding. Opgehaald op 30-12-2026. Het zijn
+fotografische opnames van oppervlakken; bijgesneden en belicht met de
+bijgeleverde reliëfgegevens. Het zijn **voorbeeldfoto's**, niet het materiaal
+van WK zelf. Vervang ze zodra Wyatt eigen foto's heeft.
+
+| Bestand | Bron | Opname |
+|---|---|---|
+| `straatzand.webp` | ambientCG | Ground080 |
+| `vulzand.webp` | ambientCG | Ground087 |
+| `menggranulaat-0-16.webp` | ambientCG | Ground111 |
+| `menggranulaat-0-31.webp` | ambientCG | Ground107 |
+| `teelaarde.webp` | Poly Haven | farm_soil |
+| `asfaltgranulaat-0-31.webp` | Poly Haven | gravel_stones (donker grind, geen asfalt) |
+
+Adressen: `https://ambientcg.com/view?id=Ground080` en
+`https://polyhaven.com/a/farm_soil`.
+
+## Foto's van WK
+
+Aangeleverd door Jelle namens Wyatt op 30-12-2026, alleen bijgesneden en
+verkleind. Originelen staan in `bronbestanden/`: `volvo-*` en `scania-*`.
+Niet gebruikt: de foto met een trailer van een ander transportbedrijf.
+
+Logo, icoon en `container.svg`
+zijn nagetekend in de huisstijl.

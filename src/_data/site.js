@@ -30,14 +30,14 @@ export default {
       naam: "Aanvoer",
       kop: "Zand, grond en granulaat",
       tekst: "Voor onder je bestrating, in je tuin of om op te hogen.",
-      beeld: "/assets/images/straatzand.webp",
+      beeld: "/assets/images/scania-overslag-800.webp",
     },
     {
       url: "/diensten/afvoer/",
       naam: "Afvoer",
       kop: "Grond, puin en afval",
       tekst: "Wij nemen mee wat weg moet, met vooraf duidelijke tarieven.",
-      beeld: "/assets/images/menggranulaat-0-31.webp",
+      beeld: "/assets/images/scania-graafmachine-800.webp",
     },
     {
       url: "/diensten/containers/",

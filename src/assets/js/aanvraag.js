@@ -154,7 +154,7 @@
       `Prijsindicatie incl. btw: ${euro(t.gross)}`,
     );
     if (rijen.some((r) => !r.prijs)) uit.push("Gedeeltelijke prijs: niet alle artikelen zijn inbegrepen.");
-    uit.push("Definitieve afrekening volgens weegbon.", "");
+    uit.push("Definitieve afrekening volgens weegbon.", "Voorwaarden: https://www.wkgrondstoffen.nl/algemene-voorwaarden/", "");
     if (v("toelichting")) uit.push(`Toelichting: ${v("toelichting")}`);
     uit.push(
       `Plaats: ${v("plaats")}`,

@@ -12,7 +12,7 @@
     <meta property="og:title" content="{{ title }}" />
     <meta property="og:description" content="{{ description }}" />
     <meta property="og:url" content="{{ page.url | absoluteUrl(site.url) }}" />
-    <meta property="og:image" content="{{ '/assets/images/og.png' | absoluteUrl(site.url) }}" />
+    <meta property="og:image" content="{{ '/assets/images/og.jpg' | absoluteUrl(site.url) }}" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#ffffff" />
     <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml" />
@@ -24,7 +24,7 @@
       "name": site.name,
       "legalName": site.eigenaar,
       "url": site.url,
-      "image": "/assets/images/og.png" | absoluteUrl(site.url),
+      "image": "/assets/images/og.jpg" | absoluteUrl(site.url),
       "telephone": site.tel,
       "email": site.email,
       "address": { "@type": "PostalAddress", "streetAddress": site.straat, "postalCode": site.postcode, "addressLocality": site.plaats, "addressRegion": "Limburg", "addressCountry": "NL" },
@@ -78,7 +78,7 @@
           </ul>
         </div>
       </div>
-      <p class="wrap voet-slot">© {% year %} {{ site.name }}, {{ site.eigenaar }}. KvK {{ site.kvk }}.</p>
+      <p class="wrap voet-slot">© {% year %} {{ site.name }}, {{ site.eigenaar }}. KvK {{ site.kvk }}. <span><a href="/algemene-voorwaarden/">Algemene voorwaarden</a> <a href="/privacyverklaring/">Privacyverklaring</a></span></p>
     </footer>
     {% for s in scripts %}<script src="/assets/js/{{ s }}" defer></script>{% endfor %}
   </body>
