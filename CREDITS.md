@@ -24,7 +24,7 @@ Aangeleverd door Jelle namens Wyatt op 30-12-2026, bijgesneden en met
 Real-ESRGAN (lokaal) verscherpt, omdat WhatsApp ze had verkleind.
 `volvo-graafmachine` is op 31-12-2026 vervangen door een scherpere versie van Wyatt (alleen bijgesneden).
 Kleine letters op de wagens kunnen daardoor iets afwijken.
-Uit de hoofdfoto is een windmolen achter de tekst weggehaald. Originelen staan in `bronbestanden/`: `volvo-*`, `scania-*` en
+De hoofdfoto is sinds 31-12-2026 `scania-laden.webp`, een door Jelle aangeleverde bewerkte versie (kenteken en opschriften wijken af van de echte wagen); rechts bijgesneden, windmolen achter de tekst weggehaald. Originelen staan in `bronbestanden/`: `volvo-*`, `scania-*` en
 `opslagcontainer` en `opslagcontainer-voorkant` (alleen bijgesneden).
 Niet gebruikt: de foto met een trailer van een ander transportbedrijf.
 

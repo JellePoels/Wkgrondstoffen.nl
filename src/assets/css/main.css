@@ -67,7 +67,7 @@ main { flex: 1; }
 
 /* Openingsvak: de foto lost onderaan op in de achtergrond van de pagina */
 .hero { position: relative; }
-.hero img { width: 100%; height: min(74vh, 52vw); min-height: 27rem; object-fit: cover; object-position: 60% 100%; mask-image: linear-gradient(#000 88%, transparent); }
+.hero img { width: 100%; height: min(80vh, 52vw); min-height: 27rem; object-fit: cover; object-position: 60% 80%; mask-image: linear-gradient(#000 88%, transparent); }
 .hero .wrap { position: absolute; inset: 0; padding-top: clamp(2rem, 5vw, 4.5rem); color: #fff; }
 .hero picture::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(12 40 80 / 0.42), transparent 48%); mask-image: linear-gradient(#000 70%, transparent 95%); }
 .hero h1 { max-width: 9.5em; }
