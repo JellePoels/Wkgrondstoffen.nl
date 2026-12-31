@@ -53,7 +53,7 @@ export default {
       naam: "Containerverhuur",
       kop: "Afval- en opslagcontainers",
       tekst: "12, 26 of 40 m³ voor afval, of 10ft en 20ft voor opslag.",
-      beeld: "/assets/images/opslagcontainer.webp",
+      beeld: "/assets/images/opslagcontainer.webp", beeldHome: "/assets/images/man-opslagcontainer",
     },
   ],
 };

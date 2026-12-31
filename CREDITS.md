@@ -34,3 +34,5 @@ Logo en icoon zijn nagetekend in de huisstijl.
 
 Barlow, SIL Open Font License 1.1, zelf gehost in
 `src/assets/fonts/`.
+
+`man-opslagcontainer` (MAN met 20ft-container, homepage) is aangeleverd voor WK op 31-12-2026.

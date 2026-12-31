@@ -1,7 +1,8 @@
 <ul class="kaarten drie">
   {% for d in site.diensten %}
   <li class="kaart klik">
-    <img src="{{ d.beeld }}" alt="" width="800" height="440" />
+    {% if d.beeldHome and page.url == "/" %}<img src="{{ d.beeldHome }}-800.webp" srcset="{{ d.beeldHome }}-800.webp 800w, {{ d.beeldHome }}-1600.webp 1600w" sizes="(max-width: 48rem) 100vw, 25rem" alt="" width="800" height="480" />
+    {% else %}<img src="{{ d.beeld }}" alt="" width="800" height="440" />{% endif %}
     <div>
       <h3><a href="{{ d.url }}">{{ d.naam }}</a></h3>
       <p class="sterk">{{ d.kop }}</p>
