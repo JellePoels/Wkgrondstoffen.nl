@@ -99,6 +99,8 @@
       </div>
       <p class="wrap voet-slot">© {% year %} {{ site.name }}, {{ site.eigenaar }}. KvK {{ site.kvk }}. <span><a href="/algemene-voorwaarden/">Algemene voorwaarden</a> <a href="/privacyverklaring/">Privacyverklaring</a></span></p>
     </footer>
+    {% import "uitleg.njk" as deel %}
+    <a href="{{ site.whatsapp }}?text={{ "Hoi Wyatt, ik heb een vraag via de website." | urlencode }}" target="_blank" rel="noopener" class="zweef" aria-label="Stuur Wyatt een WhatsApp-bericht">{{ deel.whatsapp() }} WhatsApp</a>
     {% for s in scripts %}<script src="/assets/js/{{ s }}" defer></script>{% endfor %}
   </body>
 </html>

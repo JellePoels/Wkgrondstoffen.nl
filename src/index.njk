@@ -5,11 +5,14 @@ description: "Zand, teelaarde, menggranulaat, afvoer en containerverhuur voor st
 ---
 {% import "uitleg.njk" as u %}
 <section class="hero">
-  <img src="/assets/images/hoofdfoto-1247.webp" srcset="/assets/images/hoofdfoto-800.webp 800w, /assets/images/hoofdfoto-1247.webp 1247w" sizes="(max-width: 48rem) 100vw, 58vw" alt="Rode Volvo-kiepwagen van WK naast een graafmachine op een berg grond" width="1247" height="1261" fetchpriority="high" />
+  <picture>
+    <source media="(max-width: 48rem)" srcset="/assets/images/hoofdfoto-800.webp 800w, /assets/images/hoofdfoto-1247.webp 1247w" sizes="100vw" width="1247" height="1155" />
+    <img src="/assets/images/hoofdfoto-breed-1600.webp" srcset="/assets/images/hoofdfoto-breed-1600.webp 1600w, /assets/images/hoofdfoto-breed-2480.webp 2479w" sizes="100vw" alt="Rode Volvo-kiepwagen van WK naast een graafmachine op een berg grond" width="2479" height="1220" fetchpriority="high" />
+  </picture>
   <div class="wrap">
     <h1>Zand nodig?<br />Puin weg?<br />Container erbij?</h1>
     <p>Wij brengen het, of halen het op. In heel Noord-Limburg en omgeving.</p>
-    <a href="/aanvragen/" class="knop">Prijs aanvragen</a>
+    <p class="knoppen"><a href="/aanvragen/" class="knop">Prijs aanvragen</a> <a href="/diensten/aanvoer/" class="knop licht">Bekijk de prijzen</a></p>
   </div>
 </section>
 

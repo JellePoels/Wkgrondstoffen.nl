@@ -24,7 +24,7 @@ Aangeleverd door Jelle namens Wyatt op 30-12-2026, bijgesneden en met
 Real-ESRGAN (lokaal) verscherpt, omdat WhatsApp ze had verkleind.
 `volvo-graafmachine` is op 31-12-2026 vervangen door een scherpere versie van Wyatt (alleen bijgesneden).
 Kleine letters op de wagens kunnen daardoor iets afwijken.
-De hoofdfoto is `volvo-graafmachine` (31-12-2026), onbewerkt. Originelen staan in `bronbestanden/`: `volvo-*`, `scania-*` en
+De hoofdfoto is `volvo-graafmachine` (31-12-2026); links loopt de achtergrond vervaagd door onder de tekst. Originelen staan in `bronbestanden/`: `volvo-*`, `scania-*` en
 `opslagcontainer` en `opslagcontainer-voorkant` (alleen bijgesneden).
 Niet gebruikt: de foto met een trailer van een ander transportbedrijf.
 
