@@ -28,6 +28,7 @@
       "url": site.url,
       "image": "/assets/images/og.jpg" | absoluteUrl(site.url),
       "telephone": site.tel,
+      "openingHoursSpecification": { "@type": "OpeningHoursSpecification", "dayOfWeek": site.openingstijden.dagen, "opens": site.openingstijden.open, "closes": site.openingstijden.dicht },
       "email": site.email,
       "address": { "@type": "PostalAddress", "streetAddress": site.straat, "postalCode": site.postcode, "addressLocality": site.plaats, "addressRegion": "Limburg", "addressCountry": "NL" },
       "areaServed": [{ "@type": "AdministrativeArea", "name": "Noord-Limburg" }, { "@type": "AdministrativeArea", "name": "Horst aan de Maas" }],
@@ -90,6 +91,7 @@
             <li><a href="tel:{{ site.tel }}">{{ site.phone }}</a></li>
             <li><a href="{{ site.whatsapp }}" target="_blank" rel="noopener">WhatsApp</a></li>
             <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+            <li class="voet-tijd">Ma t/m za <span>{{ site.openingstijden.open }}–{{ site.openingstijden.dicht }}</span></li>
           </ul>
         </div>
       </div>

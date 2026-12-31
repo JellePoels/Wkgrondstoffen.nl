@@ -15,6 +15,13 @@ description: "App, bel of mail WK Grondstoffen & Transport: 06 8191 5363 of info
     <li><h2 class="als-h3">Mailen</h2><p>{{ site.email }}</p><a href="mailto:{{ site.email }}" class="knop rand">Stuur een mail</a></li>
   </ul>
 </section>
+<section class="wrap vak tijden">
+  <h2>Openingstijden</h2>
+  <dl class="gegevens">
+    {% for r in site.openingstijden.regels %}<div><dt>{{ r[0] }}</dt><dd>{{ r[1] }}</dd></div>
+    {% endfor %}
+  </dl>
+</section>
 <section class="wrap vak">
   <div class="paneel naast">
     <div><h2>Weet je al wat je nodig hebt?</h2><p>Stel je aanvraag samen en zie direct een prijsindicatie, inclusief transport binnen Noord-Limburg.</p></div>

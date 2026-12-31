@@ -8,6 +8,8 @@ eleventyExcludeFromCollections: true
 
 Contact: {{ site.phone }} (telefoon en WhatsApp), {{ site.email }}. KvK {{ site.kvk }}.
 
+Openingstijden: {% for r in site.openingstijden.regels %}{{ r[0] | lower }} {{ r[1] | lower }}{{ ", " if not loop.last }}{% endfor %}.
+
 ## Prijzen (excl. btw)
 
 {{ prijzen.voorbehoud }}

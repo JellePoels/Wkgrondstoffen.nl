@@ -9,6 +9,12 @@ export default {
   whatsapp: "https://wa.me/31681915363",
   email: "info@wklok.nl",
 
+  // Gelijk houden met het Google-bedrijfsprofiel (bevestigd door Wyatt op 31-12-2026).
+  openingstijden: {
+    regels: [["Maandag t/m zaterdag", "08:00 tot 18:00"], ["Zondag", "Gesloten"]],
+    dagen: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], open: "08:00", dicht: "18:00",
+  },
+
   opslagpartner: { naam: "Opslagvoorthuis.nl", url: "https://www.opslagvoorthuis.nl/" },
 
   eigenaar: "Wyatt Klok",
