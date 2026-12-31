@@ -22,6 +22,7 @@ Adressen: `https://ambientcg.com/view?id=Ground080` en
 
 Aangeleverd door Jelle namens Wyatt op 30-12-2026, bijgesneden en met
 Real-ESRGAN (lokaal) verscherpt, omdat WhatsApp ze had verkleind.
+`volvo-graafmachine` is op 31-12-2026 vervangen door een scherpere versie van Wyatt (alleen bijgesneden).
 Kleine letters op de wagens kunnen daardoor iets afwijken.
 Uit de hoofdfoto is een windmolen achter de tekst weggehaald. Originelen staan in `bronbestanden/`: `volvo-*`, `scania-*` en
 `opslagcontainer` en `opslagcontainer-voorkant` (alleen bijgesneden).
