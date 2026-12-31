@@ -282,3 +282,4 @@ figcaption { margin-top: 0.5rem; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 .voet-tijd { padding-block: 0.25rem; }
 .voet-tijd span { white-space: nowrap; }
+footer li a.voet-facebook { display: inline-flex; align-items: center; gap: 0.5rem; }

@@ -8,6 +8,7 @@ export default {
   tel: "+31681915363",
   whatsapp: "https://wa.me/31681915363",
   email: "info@wklok.nl",
+  facebook: "https://www.facebook.com/p/WK-Transport-Verhuur-Grondstoffenhandel-Opslagcontainers-61594817666598/",
 
   // Gelijk houden met het Google-bedrijfsprofiel (bevestigd door Wyatt op 31-12-2026).
   openingstijden: {
