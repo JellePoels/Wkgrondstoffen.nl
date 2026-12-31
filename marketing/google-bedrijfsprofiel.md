@@ -7,6 +7,7 @@
 - Bekijken: https://www.google.com/maps/search/?api=1&query=WK&query_place_id=ChIJw7VRADhCx0cR9o-SuiqytD4
 
 Maak dus **geen tweede profiel** aan, maar claim dit: https://business.google.com/create?fp=4518432222747987958&hl=nl
+Stand 31-12-2026: Jelle kan het profiel bewerken, Google behandelt de verificatie nog. Naam, categorie en adres pas daarna aanpassen.
 Zet **geen** zoekwoorden in de bedrijfsnaam; dat mag niet van Google.
 
 **Bedrijfsnaam**
@@ -36,6 +37,10 @@ WK Grondstoffen & Transport is het bedrijf van Wyatt Klok uit Swolgen. We bezorg
 ```
 https://www.wkgrondstoffen.nl/?utm_source=google&utm_medium=organic&utm_campaign=bedrijfsprofiel
 ```
+**Chat (WhatsApp)**
+```
+https://wa.me/31681915363
+```
 **Werkgebied** (één voor één toevoegen)
 ```
 Horst aan de Maas
@@ -51,6 +56,39 @@ Peel en Maas
 ```
 **Adres:** komen klanten niet langs? Kies dan dat je alleen bij klanten komt; het straatadres blijft dan verborgen.
 **Openingstijden:** [AANVULLEN door Wyatt]
+
+## Services (naam max. 120, tekst max. 300 tekens)
+
+```
+Zand, grond en granulaat bezorgen
+```
+```
+We bezorgen straatzand, vulzand, teelaarde, menggranulaat en asfaltgranulaat in Noord-Limburg. Voor je terras, oprit, tuin of om op te hogen. Ook voor kleine klussen.
+```
+```
+Grond en puin afvoeren
+```
+```
+Uitgegraven grond, tegels, stenen en beton laten ophalen. Houd puin apart van hout, plastic en ander afval, dan blijft het goedkoper. Je hoort de prijs vooraf.
+```
+```
+Bouwafval, groenafval en dakleer afvoeren
+```
+```
+We halen bouw- en sloopafval, bedrijfsafval, snoeiafval, hout en dakleer op. Stuur een foto via WhatsApp, dan hoor je vooraf wat het kost.
+```
+```
+Afvalcontainer huren
+```
+```
+Afvalcontainers van 12, 26 en 40 m³ voor puin, grond, groenafval en bouwafval. We zetten de container neer en halen hem weer op. Vraag vooraf bij je gemeente na of je een vergunning nodig hebt als hij op straat komt.
+```
+```
+Opslagcontainer huren
+```
+```
+Opslagcontainers van 10ft en 20ft voor spullen, gereedschap of materiaal. Te huur per week, per 4 weken of per 3 maanden.
+```
 
 ## Producten en diensten
 
