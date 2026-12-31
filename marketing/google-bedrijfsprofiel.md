@@ -43,6 +43,12 @@ https://wa.me/31681915363
 ```
 **Werkgebied** (één voor één toevoegen)
 ```
+Limburg
+```
+```
+Noord-Brabant
+```
+```
 Horst aan de Maas
 ```
 ```
@@ -54,7 +60,7 @@ Venlo
 ```
 Peel en Maas
 ```
-**Adres:** komen klanten niet langs? Kies dan dat je alleen bij klanten komt; het straatadres blijft dan verborgen.
+**Adres:** klanten komen niet langs (Jelle, 31-12-2026). Na de verificatie het adres verbergen; alleen het servicegebied blijft zichtbaar.
 **Openingstijden:** maandag t/m zaterdag 08:00–18:00, zondag gesloten (staat ook op de site, `src/_data/site.js`)
 
 ## Services (naam max. 120, tekst max. 300 tekens)
