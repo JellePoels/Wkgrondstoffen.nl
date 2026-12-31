@@ -66,12 +66,12 @@ main { flex: 1; }
 .uitklap .knop { width: 100%; margin-top: 1.1rem; }
 
 /* Openingsvak: de foto lost onderaan op in de achtergrond van de pagina */
-.hero { position: relative; }
-.hero img { width: 100%; height: min(80vh, 52vw); min-height: 27rem; object-fit: cover; object-position: 60% 80%; mask-image: linear-gradient(#000 88%, transparent); }
-.hero .wrap { position: absolute; inset: 0; padding-top: clamp(2rem, 5vw, 4.5rem); color: #fff; }
-.hero picture::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(12 40 80 / 0.42), transparent 48%); mask-image: linear-gradient(#000 70%, transparent 95%); }
-.hero h1 { max-width: 9.5em; }
-.hero p { max-width: 24rem; margin: 1rem 0 1.6rem; font-size: 1.2rem; }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) 58vw; align-items: center; }
+.hero img { grid-column: 2; grid-row: 1; width: 100%; height: clamp(27rem, 52vw, 80vh); object-fit: cover; object-position: 50% 85%; border-radius: 10px 0 0 10px; }
+.hero .wrap { grid-column: 1 / -1; grid-row: 1; }
+.hero .wrap > * { position: relative; }
+.hero h1 { max-width: 34vw; font-size: clamp(2rem, 3.9vw, 3.5rem); }
+.hero p { max-width: min(24rem, 32vw); margin: 1rem 0 1.6rem; font-size: 1.2rem; }
 
 /* Materialen */
 .kern { display: grid; grid-template-columns: 1fr 1.5fr; gap: 2rem 4rem; }
@@ -257,9 +257,11 @@ figcaption { margin-top: 0.5rem; }
   .kop .wrap { min-height: 4.4rem; }
   .vak { padding-block: 3rem; }
   .paginakop { padding-block: 2.5rem 1.8rem; }
-  .hero img { height: auto; min-height: 0; }
-  .hero picture::after { display: none; }
-  .hero .wrap { position: static; padding-block: 1.6rem 0; color: inherit; }
+  .hero { display: block; }
+  .hero img { height: auto; aspect-ratio: 1.08; border-radius: 0; }
+  .hero .wrap { padding-top: 1.6rem; }
+  .hero h1, .hero p { max-width: none; }
+  .hero h1 { font-size: 2.1rem; }
   .kern, .appen { grid-template-columns: minmax(0, 1fr); }
   .kern a:not(.link) { grid-template-columns: 6rem 1fr auto; gap: 1rem; padding-right: 1rem; }
   .kopfoto { aspect-ratio: 16 / 10; }
